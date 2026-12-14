@@ -1,0 +1,789 @@
+{
+  "$comment": "Written by the Prism Obsidian plugin. `blocks` = status of the last render of each viz block, `errors` = errors of those renders, newest first. Line numbers are 1-based note lines. Entries are refreshed whenever a block renders in Obsidian (blocks render when visible). `interrupted` = the block was unloaded before it finished loading; render it with prism-render.mjs to get a result.",
+  "updated": "2026-12-13T08:44:49.093Z",
+  "blocks": {
+    "#h0471143649": {
+      "block": "#h0471143649",
+      "notePath": "",
+      "title": "Road to the Lisbon half marathon",
+      "status": "ok",
+      "renderedAt": "2026-11-05T05:39:48.675Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "#h0c70db8212": {
+      "block": "#h0c70db8212",
+      "notePath": "",
+      "title": "This month",
+      "status": "ok",
+      "renderedAt": "2026-11-05T05:39:48.685Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "#h1772cd4f9f": {
+      "block": "#h1772cd4f9f",
+      "notePath": "",
+      "title": "A month of money",
+      "status": "ok",
+      "renderedAt": "2026-11-05T05:39:55.277Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "#h08e1ddc6d3": {
+      "block": "#h08e1ddc6d3",
+      "notePath": "",
+      "title": "A few notes and their links",
+      "status": "ok",
+      "renderedAt": "2026-11-05T05:39:55.646Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "#h04ba860cfe": {
+      "block": "#h04ba860cfe",
+      "notePath": "",
+      "title": "Kilometers per week",
+      "status": "ok",
+      "renderedAt": "2026-11-05T05:39:56.046Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "#h081dd1ff35": {
+      "block": "#h081dd1ff35",
+      "notePath": "",
+      "title": "Reading pace",
+      "status": "ok",
+      "renderedAt": "2026-11-05T05:39:56.145Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C1 线性表/P02 顺序表 (Sequence List).md#0": {
+      "block": "Part2 线性表/C1 线性表/P02 顺序表 (Sequence List).md#0",
+      "notePath": "Part2 线性表/C1 线性表/P02 顺序表 (Sequence List).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 80,
+        "end": 289
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-01T08:32:04.918Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C1 线性表/P02 顺序表 (Sequence List).md#1": {
+      "block": "Part2 线性表/C1 线性表/P02 顺序表 (Sequence List).md#1",
+      "notePath": "Part2 线性表/C1 线性表/P02 顺序表 (Sequence List).md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 313,
+        "end": 541
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-01T08:32:12.674Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P04 单链表.md#0": {
+      "block": "Part2 线性表/C2 单链表/P04 单链表.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P04 单链表.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 56,
+        "end": 247
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-07T13:52:29.339Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P04 单链表.md#1": {
+      "block": "Part2 线性表/C2 单链表/P04 单链表.md#1",
+      "notePath": "Part2 线性表/C2 单链表/P04 单链表.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 295,
+        "end": 495
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-09T06:50:05.963Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P04 单链表.md#2": {
+      "block": "Part2 线性表/C2 单链表/P04 单链表.md#2",
+      "notePath": "Part2 线性表/C2 单链表/P04 单链表.md",
+      "blockIndex": 2,
+      "lines": {
+        "start": 533,
+        "end": 727
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-08T03:56:28.385Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P04 单链表.md#3": {
+      "block": "Part2 线性表/C2 单链表/P04 单链表.md#3",
+      "notePath": "Part2 线性表/C2 单链表/P04 单链表.md",
+      "blockIndex": 3,
+      "lines": {
+        "start": 770,
+        "end": 972
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-09T06:54:30.303Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P05 单链表应用 --- 快慢指针1.md#0": {
+      "block": "Part2 线性表/C2 单链表/P05 单链表应用 --- 快慢指针1.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P05 单链表应用 --- 快慢指针1.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 5,
+        "end": 242
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-01T08:32:20.227Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P06 单链表应用 --- 快慢指针2.md#0": {
+      "block": "Part2 线性表/C2 单链表/P06 单链表应用 --- 快慢指针2.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P06 单链表应用 --- 快慢指针2.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 5,
+        "end": 248
+      },
+      "status": "interrupted",
+      "renderedAt": "2026-11-12T07:36:48.388Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P07 单链表应用 --- 数组标记去重.md#0": {
+      "block": "Part2 线性表/C2 单链表/P07 单链表应用 --- 数组标记去重.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P07 单链表应用 --- 数组标记去重.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 5,
+        "end": 286
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T07:36:49.962Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P08 单链表应用 --- 反转链表.md#0": {
+      "block": "Part2 线性表/C2 单链表/P08 单链表应用 --- 反转链表.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P08 单链表应用 --- 反转链表.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 5,
+        "end": 192
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T07:36:53.687Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P09 单链表应用 --- 删除中间节点.md#0": {
+      "block": "Part2 线性表/C2 单链表/P09 单链表应用 --- 删除中间节点.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P09 单链表应用 --- 删除中间节点.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 8,
+        "end": 235
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T07:36:55.898Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P10 单链表应用 --- 按条件插入.md#0": {
+      "block": "Part2 线性表/C2 单链表/P10 单链表应用 --- 按条件插入.md#0",
+      "notePath": "Part2 线性表/C2 单链表/P10 单链表应用 --- 按条件插入.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 7,
+        "end": 304
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T09:08:33.896Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P12 单向循环链表 (Circular Linked List).md#0": {
+      "block": "Part2 线性表/C2 单链表/P12 单向循环链表 (Circular Linked List).md#0",
+      "notePath": "Part2 线性表/C2 单链表/P12 单向循环链表 (Circular Linked List).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 14,
+        "end": 208
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T10:37:14.832Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C2 单链表/P12 单向循环链表 (Circular Linked List).md#1": {
+      "block": "Part2 线性表/C2 单链表/P12 单向循环链表 (Circular Linked List).md#1",
+      "notePath": "Part2 线性表/C2 单链表/P12 单向循环链表 (Circular Linked List).md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 234,
+        "end": 425
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T10:39:45.135Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part2 线性表/C3 双向链表/P13 双向链表 (Double Linked List).md#0": {
+      "block": "Part2 线性表/C3 双向链表/P13 双向链表 (Double Linked List).md#0",
+      "notePath": "Part2 线性表/C3 双向链表/P13 双向链表 (Double Linked List).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 40,
+        "end": 241
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T11:55:18.579Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C1 栈/P1 栈 (Stack).md#0": {
+      "block": "Part3 栈 & 队列/C1 栈/P1 栈 (Stack).md#0",
+      "notePath": "Part3 栈 & 队列/C1 栈/P1 栈 (Stack).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 16,
+        "end": 208
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T13:11:58.438Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C2 队列/P1 队列 (queue).md#0": {
+      "block": "Part3 栈 & 队列/C2 队列/P1 队列 (queue).md#0",
+      "notePath": "Part3 栈 & 队列/C2 队列/P1 队列 (queue).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 11,
+        "end": 217
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T13:12:06.035Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C2 队列/P2 队列的 顺序 实现.md#0": {
+      "block": "Part3 栈 & 队列/C2 队列/P2 队列的 顺序 实现.md#0",
+      "notePath": "Part3 栈 & 队列/C2 队列/P2 队列的 顺序 实现.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 155,
+        "end": 392
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-12T13:34:13.688Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C3 递归/P1 递归.md#0": {
+      "block": "Part3 栈 & 队列/C3 递归/P1 递归.md#0",
+      "notePath": "Part3 栈 & 队列/C3 递归/P1 递归.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 39,
+        "end": 240
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-17T16:06:14.606Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C3 递归/P1 递归.md#1": {
+      "block": "Part3 栈 & 队列/C3 递归/P1 递归.md#1",
+      "notePath": "Part3 栈 & 队列/C3 递归/P1 递归.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 271,
+        "end": 466
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-13T10:12:37.649Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C1 栈/P4 表达式求值.md#0": {
+      "block": "Part3 栈 & 队列/C1 栈/P4 表达式求值.md#0",
+      "notePath": "Part3 栈 & 队列/C1 栈/P4 表达式求值.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 137,
+        "end": 367
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-18T05:42:22.568Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C1 栈/P5 中缀转后缀.md#0": {
+      "block": "Part3 栈 & 队列/C1 栈/P5 中缀转后缀.md#0",
+      "notePath": "Part3 栈 & 队列/C1 栈/P5 中缀转后缀.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 155,
+        "end": 316
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-24T06:24:32.061Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part4 串 & 数组 & 广义表/C1 串/P1 模式匹配 --- BF算法.md#0": {
+      "block": "Part4 串 & 数组 & 广义表/C1 串/P1 模式匹配 --- BF算法.md#0",
+      "notePath": "Part4 串 & 数组 & 广义表/C1 串/P1 模式匹配 --- BF算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 93,
+        "end": 286
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-19T06:33:47.987Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md#0": {
+      "block": "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md#0",
+      "notePath": "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 12,
+        "end": 168
+      },
+      "status": "error",
+      "renderedAt": "2026-12-01T06:03:59.790Z",
+      "errors": 1,
+      "warnings": 0
+    },
+    "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md#1": {
+      "block": "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md#1",
+      "notePath": "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 173,
+        "end": 359
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-26T09:34:36.625Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C1 栈/P6 利用栈完成 括号匹配 或 进制转换.md#0": {
+      "block": "Part3 栈 & 队列/C1 栈/P6 利用栈完成 括号匹配 或 进制转换.md#0",
+      "notePath": "Part3 栈 & 队列/C1 栈/P6 利用栈完成 括号匹配 或 进制转换.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 40,
+        "end": 226
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-26T09:34:28.146Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part3 栈 & 队列/C1 栈/P6 利用栈完成 括号匹配 或 进制转换.md#1": {
+      "block": "Part3 栈 & 队列/C1 栈/P6 利用栈完成 括号匹配 或 进制转换.md#1",
+      "notePath": "Part3 栈 & 队列/C1 栈/P6 利用栈完成 括号匹配 或 进制转换.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 261,
+        "end": 443
+      },
+      "status": "ok",
+      "renderedAt": "2026-11-24T06:50:16.297Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C1 树/P4 二叉树的遍历.md#0": {
+      "block": "Part5 树/C1 树/P4 二叉树的遍历.md#0",
+      "notePath": "Part5 树/C1 树/P4 二叉树的遍历.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 18,
+        "end": 187
+      },
+      "status": "interrupted",
+      "renderedAt": "2026-12-01T08:30:42.573Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C1 树/P4 二叉树的遍历.md#1": {
+      "block": "Part5 树/C1 树/P4 二叉树的遍历.md#1",
+      "notePath": "Part5 树/C1 树/P4 二叉树的遍历.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 238,
+        "end": 407
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-01T08:00:55.361Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C1 树/P4 二叉树的遍历.md#2": {
+      "block": "Part5 树/C1 树/P4 二叉树的遍历.md#2",
+      "notePath": "Part5 树/C1 树/P4 二叉树的遍历.md",
+      "blockIndex": 2,
+      "lines": {
+        "start": 414,
+        "end": 583
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-01T08:01:09.967Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C1 树/P5 推导二叉树.md#0": {
+      "block": "Part5 树/C1 树/P5 推导二叉树.md#0",
+      "notePath": "Part5 树/C1 树/P5 推导二叉树.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 14,
+        "end": 177
+      },
+      "status": "interrupted",
+      "renderedAt": "2026-12-01T08:30:45.860Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C1 树/P6 线索二叉树.md#0": {
+      "block": "Part5 树/C1 树/P6 线索二叉树.md#0",
+      "notePath": "Part5 树/C1 树/P6 线索二叉树.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 12,
+        "end": 236
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-01T14:54:49.600Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C2 哈夫曼树/P1 哈夫曼树 (Huffman tree).md#0": {
+      "block": "Part5 树/C2 哈夫曼树/P1 哈夫曼树 (Huffman tree).md#0",
+      "notePath": "Part5 树/C2 哈夫曼树/P1 哈夫曼树 (Huffman tree).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 25,
+        "end": 232
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-06T08:19:08.746Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C2 哈夫曼树/P2 哈夫曼编码.md#0": {
+      "block": "Part5 树/C2 哈夫曼树/P2 哈夫曼编码.md#0",
+      "notePath": "Part5 树/C2 哈夫曼树/P2 哈夫曼编码.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 20,
+        "end": 177
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-06T08:19:16.283Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C3 树 森林 二叉树 的转换/P1 树 和 二叉树.md#0": {
+      "block": "Part5 树/C3 树 森林 二叉树 的转换/P1 树 和 二叉树.md#0",
+      "notePath": "Part5 树/C3 树 森林 二叉树 的转换/P1 树 和 二叉树.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 12,
+        "end": 175
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-02T12:22:03.758Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C3 树 森林 二叉树 的转换/P1 树 和 二叉树.md#1": {
+      "block": "Part5 树/C3 树 森林 二叉树 的转换/P1 树 和 二叉树.md#1",
+      "notePath": "Part5 树/C3 树 森林 二叉树 的转换/P1 树 和 二叉树.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 187,
+        "end": 344
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-02T12:21:19.594Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C3 树 森林 二叉树 的转换/P2 森林 和 二叉树.md#0": {
+      "block": "Part5 树/C3 树 森林 二叉树 的转换/P2 森林 和 二叉树.md#0",
+      "notePath": "Part5 树/C3 树 森林 二叉树 的转换/P2 森林 和 二叉树.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 12,
+        "end": 173
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-02T12:34:56.692Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C3 树 森林 二叉树 的转换/P2 森林 和 二叉树.md#1": {
+      "block": "Part5 树/C3 树 森林 二叉树 的转换/P2 森林 和 二叉树.md#1",
+      "notePath": "Part5 树/C3 树 森林 二叉树 的转换/P2 森林 和 二叉树.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 182,
+        "end": 344
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-02T12:35:14.527Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part5 树/C4 树 的遍历/P3 层序遍历.md#0": {
+      "block": "Part5 树/C4 树 的遍历/P3 层序遍历.md#0",
+      "notePath": "Part5 树/C4 树 的遍历/P3 层序遍历.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 31,
+        "end": 261
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-02T13:08:35.703Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C2 图的存储结构/P05 十字链表 (稀疏矩阵).md#0": {
+      "block": "Part6 图/C2 图的存储结构/P05 十字链表 (稀疏矩阵).md#0",
+      "notePath": "Part6 图/C2 图的存储结构/P05 十字链表 (稀疏矩阵).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 5,
+        "end": 307
+      },
+      "status": "rendering",
+      "renderedAt": "2026-12-13T05:32:34.622Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C2 图的存储结构/P06 邻接多重表.md#0": {
+      "block": "Part6 图/C2 图的存储结构/P06 邻接多重表.md#0",
+      "notePath": "Part6 图/C2 图的存储结构/P06 邻接多重表.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 15,
+        "end": 260
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T05:32:36.210Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md#0": {
+      "block": "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md#0",
+      "notePath": "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 6,
+        "end": 168
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T05:32:40.435Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md#0": {
+      "block": "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md#0",
+      "notePath": "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 7,
+        "end": 191
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T05:32:43.041Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md#1": {
+      "block": "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md#1",
+      "notePath": "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 174,
+        "end": 267
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T05:32:40.439Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md#2": {
+      "block": "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md#2",
+      "notePath": "Part6 图/C3 图的遍历/P07 深度优先搜索 (DFS).md",
+      "blockIndex": 2,
+      "lines": {
+        "start": 271,
+        "end": 448
+      },
+      "status": "interrupted",
+      "renderedAt": "2026-12-10T11:04:57.643Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md#1": {
+      "block": "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md#1",
+      "notePath": "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 197,
+        "end": 311
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T05:32:43.038Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md#2": {
+      "block": "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md#2",
+      "notePath": "Part6 图/C3 图的遍历/P08 广度优先搜索 (BFS).md",
+      "blockIndex": 2,
+      "lines": {
+        "start": 317,
+        "end": 429
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-10T11:11:58.508Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P11 Prim 算法.md#0": {
+      "block": "Part6 图/C4 图的查找/P11 Prim 算法.md#0",
+      "notePath": "Part6 图/C4 图的查找/P11 Prim 算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 9,
+        "end": 145
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-12T09:11:04.717Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P11 Prim 算法.md#1": {
+      "block": "Part6 图/C4 图的查找/P11 Prim 算法.md#1",
+      "notePath": "Part6 图/C4 图的查找/P11 Prim 算法.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 152,
+        "end": 290
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-11T05:05:54.917Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P10 Kruskal 算法.md#0": {
+      "block": "Part6 图/C4 图的查找/P10 Kruskal 算法.md#0",
+      "notePath": "Part6 图/C4 图的查找/P10 Kruskal 算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 18,
+        "end": 175
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T04:30:57.749Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P13 Dijkstra 算法.md#0": {
+      "block": "Part6 图/C4 图的查找/P13 Dijkstra 算法.md#0",
+      "notePath": "Part6 图/C4 图的查找/P13 Dijkstra 算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 22,
+        "end": 208
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T06:06:27.526Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P14 Floyd 算法.md#0": {
+      "block": "Part6 图/C4 图的查找/P14 Floyd 算法.md#0",
+      "notePath": "Part6 图/C4 图的查找/P14 Floyd 算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 158,
+        "end": 319
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T06:11:13.404Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P14 Floyd 算法.md#1": {
+      "block": "Part6 图/C4 图的查找/P14 Floyd 算法.md#1",
+      "notePath": "Part6 图/C4 图的查找/P14 Floyd 算法.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 158,
+        "end": 306
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T06:09:16.739Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P15 拓扑排序 (AOV).md#0": {
+      "block": "Part6 图/C4 图的查找/P15 拓扑排序 (AOV).md#0",
+      "notePath": "Part6 图/C4 图的查找/P15 拓扑排序 (AOV).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 14,
+        "end": 175
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T06:40:53.237Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "Part6 图/C4 图的查找/P16 关键路径 (AOE).md#0": {
+      "block": "Part6 图/C4 图的查找/P16 关键路径 (AOE).md#0",
+      "notePath": "Part6 图/C4 图的查找/P16 关键路径 (AOE).md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 23,
+        "end": 160
+      },
+      "status": "ok",
+      "renderedAt": "2026-12-13T08:04:37.275Z",
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "errors": [
+    {
+      "time": "2026-12-01T06:04:14.817Z",
+      "block": "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md#0",
+      "notePath": "Part4 串 & 数组 & 广义表/C1 串/P2 模式匹配 --- KMP算法.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 12,
+        "end": 168
+      },
+      "kind": "timeout",
+      "message": "Block did not finish loading within 15s (slow code or an infinite loop?)."
+    }
+  ]
+}

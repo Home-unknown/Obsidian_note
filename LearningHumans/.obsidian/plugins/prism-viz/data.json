@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "defaultHeight": 240,
+    "maxAutoHeight": 6000,
+    "themeSync": true,
+    "networkAllowlist": [],
+    "snapshots": false,
+    "lazyRender": true,
+    "errorLog": true,
+    "dataFolders": [],
+    "online": {
+      "http": false,
+      "httpConfirm": true,
+      "web": false
+    },
+    "showGuideAfterUpdate": true,
+    "noteEdits": true,
+    "editorErrors": true,
+    "hoverDelay": 600
+  },
+  "state": {},
+  "blockPrints": {},
+  "editApprovals": [],
+  "guideVersion": "0.8.0"
+}

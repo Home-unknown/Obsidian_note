@@ -1,0 +1,20 @@
+{
+  "data": {
+    "repos": {},
+    "summary": {
+      "totalRepos": 0,
+      "totalPlugins": 0,
+      "totalTranslations": 0,
+      "totalContributors": 0,
+      "totalStars": 0,
+      "languageDistribution": {}
+    },
+    "lastUpdated": "2026-10-18T16:47:33.917Z",
+    "leaderboard": {
+      "topReposByStars": [],
+      "topReposByActivity": [],
+      "topAuthors": []
+    }
+  },
+  "fetchedAt": 1792342054745
+}

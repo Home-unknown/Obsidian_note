@@ -1,0 +1,42 @@
+.yuhanbo-python-runner-code {
+    position: relative;
+    margin-block: var(--size-4-3);
+    padding: var(--size-4-3);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: var(--radius-m);
+    background: var(--background-secondary);
+}
+
+.yuhanbo-python-runner-code pre {
+    margin: 0;
+    padding-block-end: var(--size-4-6);
+    overflow-x: auto;
+}
+
+.yuhanbo-python-runner-code__run {
+    position: absolute;
+    right: var(--size-4-2);
+    bottom: var(--size-4-2);
+}
+
+.yuhanbo-python-runner-modal__header {
+    display: flex;
+    gap: var(--size-4-3);
+    align-items: center;
+    justify-content: space-between;
+}
+
+.yuhanbo-python-runner-modal__header h2 {
+    margin: 0;
+}
+
+.yuhanbo-python-runner-output {
+    max-height: 60vh;
+    margin-block-start: var(--size-4-4);
+    padding: var(--size-4-3);
+    overflow: auto;
+    border-radius: var(--radius-s);
+    background: var(--background-secondary);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "yuhanbo-python-runner",
+  "name": "Yuhanbo Python Runner",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Run Python code blocks with a local interpreter and view their output inside your notes.",
+  "author": "Yuhanbo Yu",
+  "authorUrl": "https://github.com/yuhanbo758",
+  "isDesktopOnly": true
+}

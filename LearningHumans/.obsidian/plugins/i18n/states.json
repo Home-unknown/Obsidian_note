@@ -1,0 +1,48 @@
+{
+    "plugins": {
+        "obsidian-minimal-settings": {
+            "id": "obsidian-minimal-settings",
+            "isApplied": true,
+            "pluginVersion": "8.2.3",
+            "translationVersion": "1.0.1"
+        },
+        "obsidian42-brat": {
+            "id": "obsidian42-brat",
+            "isApplied": true,
+            "pluginVersion": "2.2.0",
+            "translationVersion": "1.0.1"
+        },
+        "obsidian-style-settings": {
+            "id": "obsidian-style-settings",
+            "isApplied": true,
+            "pluginVersion": "1.0.9",
+            "translationVersion": "1.0.1"
+        },
+        "table-editor-obsidian": {
+            "id": "table-editor-obsidian",
+            "isApplied": true,
+            "pluginVersion": "0.23.2",
+            "translationVersion": "1.0.1"
+        },
+        "obsidian-hover-editor": {
+            "id": "obsidian-hover-editor",
+            "isApplied": true,
+            "pluginVersion": "0.11.29",
+            "translationVersion": "1.0.1"
+        },
+        "prism-viz": {
+            "id": "prism-viz",
+            "isApplied": true,
+            "pluginVersion": "0.8.0",
+            "translationVersion": "1.0.0"
+        }
+    },
+    "themes": {
+        "Minimal": {
+            "id": "Minimal",
+            "isApplied": true,
+            "pluginVersion": "8.2.2",
+            "translationVersion": "1.0.1"
+        }
+    }
+}

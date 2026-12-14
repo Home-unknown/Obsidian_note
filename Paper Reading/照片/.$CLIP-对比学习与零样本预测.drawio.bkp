@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="DSH" version="24.7.17" type="device">
+  <diagram id="clip-contrastive" name="CLIP">
+    <mxGraphModel dx="2200" dy="1400" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2020" pageHeight="1320" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Learning Transferable Visual Models From Natural Language Supervision" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=29;fontColor=#1F2328;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="12" width="1400" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="title_sub" value="CLIP：Contrastive Language–Image Pre-training　|　用自然语言监督，学习可迁移的视觉模型" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=13;fontColor=#4A4F57;" vertex="1" parent="1">
+          <mxGeometry x="40" y="62" width="1350" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="note_prompt" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="1510" y="10" width="470" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="note_prompt_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="note_prompt">
+          <mxGeometry x="0" y="0" width="470" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="note_prompt_chip" value="Prompt 技巧" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="note_prompt">
+          <mxGeometry x="10" y="10" width="92" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="note_prompt_tx" value="把类别名放进自然语言模板，例如 “A photo of a {object}.”；&lt;br&gt;多个模板的文本嵌入取平均（Prompt Ensemble），可进一步提升零样本准确率。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="note_prompt">
+          <mxGeometry x="12" y="38" width="444" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="panel1" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=2;fillColor=none;strokeColor=#E8A33D;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;dashed=1;dashPattern=9 7;" vertex="1" parent="1">
+          <mxGeometry x="40" y="126" width="960" height="1124" as="geometry" />
+        </mxCell>
+        <mxCell id="panel1_chip" value="① Contrastive pre-training" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;fillColor=#FFF4E5;strokeColor=#E8A33D;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12.5;fontColor=#8A4B00;fontStyle=1;spacingLeft=12;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="60" y="146" width="226" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="panel1_sub" value="对比式预训练：让匹配的图文靠近，让不匹配的远离" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=12;fontColor=#5A5F66;" vertex="1" parent="1">
+          <mxGeometry x="300" y="148" width="660" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_text_tower" value="文本塔 · Text tower" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10.5;fontColor=#8E6BB0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="186" width="220" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="t1card" value="“Pepper the aussie pup”" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="204" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t2card" value="“A tabby cat on a sofa”" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="244" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t3card" value="“A red sports car”" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="284" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t4card" value="“A white airplane”" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="324" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="text_enc" value="Text Encoder&lt;br&gt;&lt;font style='font-size:9px'&gt;Transformer&lt;/font&gt;" style="shape=trapezoid;perimeter=trapezoidPerimeter;direction=east;whiteSpace=wrap;html=1;fillColor=#E9E0F5;strokeColor=#8E6BB0;strokeWidth=1.5;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#4A2E6F;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="200" width="165" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="T1" value="T&lt;sub&gt;1&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="620" y="272" width="80" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="T2" value="T&lt;sub&gt;2&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="700" y="272" width="80" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="T3" value="T&lt;sub&gt;3&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="780" y="272" width="80" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="T4" value="T&lt;sub&gt;4&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="860" y="272" width="80" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_T" value="文本嵌入  T&lt;sub&gt;1&lt;/sub&gt; … T&lt;sub&gt;N&lt;/sub&gt;（batch = N）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="620" y="244" width="320" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_img_tower" value="图像塔 · Image tower" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10.5;fontColor=#6E9B69;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="386" width="185" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="t1img" value="一张狗的图片" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="422" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t2img" value="一张猫的图片" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="462" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t3img" value="一张跑车的图片" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="502" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="t4img" value="一张飞机的图片" style="whiteSpace=wrap;html=1;rounded=1;arcSize=8;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10.5;fontColor=#5A4225;spacingLeft=8;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="80" y="542" width="175" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="img_enc" value="Image Encoder&lt;br&gt;&lt;font style='font-size:9px'&gt;ViT / ResNet&lt;/font&gt;" style="shape=trapezoid;perimeter=trapezoidPerimeter;direction=east;whiteSpace=wrap;html=1;fillColor=#DDEED8;strokeColor=#6E9B69;strokeWidth=1.5;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#2F5A2C;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="415" width="165" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="I1" value="I&lt;sub&gt;1&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#EEF6EB;strokeColor=#7FA97B;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#2F5A2C;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="525" y="390" width="75" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="I2" value="I&lt;sub&gt;2&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#EEF6EB;strokeColor=#7FA97B;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#2F5A2C;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="525" y="451" width="75" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="I3" value="I&lt;sub&gt;3&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#EEF6EB;strokeColor=#7FA97B;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#2F5A2C;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="525" y="512" width="75" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="I4" value="I&lt;sub&gt;4&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#EEF6EB;strokeColor=#7FA97B;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#2F5A2C;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="525" y="573" width="75" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_I" value="图像嵌入" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="508" y="360" width="110" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="m11" value="0.92" style="whiteSpace=wrap;html=1;fillColor=#DCE9F7;strokeColor=#5B8DB8;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=15;fontColor=#1F3B57;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="620" y="390" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m12" value="0.13" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="700" y="390" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m13" value="0.07" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="780" y="390" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m14" value="0.04" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="860" y="390" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m21" value="0.11" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="620" y="451" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m22" value="0.89" style="whiteSpace=wrap;html=1;fillColor=#DCE9F7;strokeColor=#5B8DB8;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=15;fontColor=#1F3B57;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="700" y="451" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m23" value="0.06" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="780" y="451" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m24" value="0.03" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="860" y="451" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m31" value="0.05" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="620" y="512" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m32" value="0.08" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="700" y="512" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m33" value="0.94" style="whiteSpace=wrap;html=1;fillColor=#DCE9F7;strokeColor=#5B8DB8;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=15;fontColor=#1F3B57;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="780" y="512" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m34" value="0.12" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="860" y="512" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m41" value="0.06" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="620" y="573" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m42" value="0.04" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="700" y="573" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m43" value="0.15" style="whiteSpace=wrap;html=1;fillColor=#FCFCFC;strokeColor=#C9CDD3;strokeWidth=0.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#8A8F98;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="780" y="573" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m44" value="0.91" style="whiteSpace=wrap;html=1;fillColor=#DCE9F7;strokeColor=#5B8DB8;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=15;fontColor=#1F3B57;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="860" y="573" width="80" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="m_note1" value="对角线 = 正样本（图文匹配）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10;fontColor=#1F3B57;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="640" width="330" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="m_note2" value="其余 N²−N = 12 个 = 负样本" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10;fontColor=#B03A2E;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="662" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="m_note3" value="N = 4（示例）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="525" y="662" width="90" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="noteA" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="64" y="704" width="290" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="noteA_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="noteA">
+          <mxGeometry x="0" y="0" width="290" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="noteA_chip" value="为什么能无监督？" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="noteA">
+          <mxGeometry x="10" y="10" width="118" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="noteA_tx" value="• 正样本：同一图文对的 (I&lt;sub&gt;i&lt;/sub&gt;, T&lt;sub&gt;i&lt;/sub&gt;)&lt;br&gt;• 负样本：同一 batch 内其余图文对&lt;br&gt;• 直接利用网页 alt-text，无需人工标注&lt;br&gt;• 目标：最大化匹配对的相似度&lt;br&gt;• 代价：需要海量图文对，CLIP 用了 4 亿对" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="noteA">
+          <mxGeometry x="12" y="42" width="266" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="noteB" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="374" y="704" width="290" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="noteB_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="noteB">
+          <mxGeometry x="0" y="0" width="290" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="noteB_chip" value="对称 InfoNCE" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="noteB">
+          <mxGeometry x="10" y="10" width="92" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="noteB_tx" value="• 对每个 I&lt;sub&gt;i&lt;/sub&gt;，在 N 个文本嵌入中做 softmax 分类&lt;br&gt;• 反方向再算一次，两个损失取平均&lt;br&gt;• 负样本越多，分母越难，表示越判别&lt;br&gt;• 温度 τ 可学习，控制分布的锐度&lt;br&gt;&lt;b&gt;L = ½ (L&lt;sub&gt;I→T&lt;/sub&gt; + L&lt;sub&gt;T→I&lt;/sub&gt;)&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="noteB">
+          <mxGeometry x="12" y="42" width="266" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="noteC" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="684" y="704" width="290" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="noteC_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="noteC">
+          <mxGeometry x="0" y="0" width="290" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="noteC_chip" value="Batch 越大越好" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="noteC">
+          <mxGeometry x="10" y="10" width="108" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="noteC_tx" value="• 负样本数随 batch 线性增长&lt;br&gt;• 更大 batch → 更难、更丰富的负样本&lt;br&gt;• CLIP 最大使用 32,768 的 batch&lt;br&gt;• 显存不够时可用 queue / memory bank&lt;br&gt;• 这也是 CLIP 训练成本高的原因" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="noteC">
+          <mxGeometry x="12" y="42" width="266" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="64" y="892" width="290" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="stat1">
+          <mxGeometry x="0" y="0" width="290" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1_big" value="4 亿" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=23;fontColor=#4A2E6F;fontStyle=1;" vertex="1" parent="stat1">
+          <mxGeometry x="10" y="8" width="270" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="stat1_lbl" value="网页图文对（WIT 400M）" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="stat1">
+          <mxGeometry x="10" y="50" width="270" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="374" y="892" width="290" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="stat2">
+          <mxGeometry x="0" y="0" width="290" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2_big" value="32,768" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=23;fontColor=#4A2E6F;fontStyle=1;" vertex="1" parent="stat2">
+          <mxGeometry x="10" y="8" width="270" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="stat2_lbl" value="最大训练 batch" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="stat2">
+          <mxGeometry x="10" y="50" width="270" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="684" y="892" width="290" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="stat3">
+          <mxGeometry x="0" y="0" width="290" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3_big" value="76.2%" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=23;fontColor=#4A2E6F;fontStyle=1;" vertex="1" parent="stat3">
+          <mxGeometry x="10" y="8" width="270" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="stat3_lbl" value="ImageNet 零样本 top-1（ViT-L/14）" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="stat3">
+          <mxGeometry x="10" y="50" width="270" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="concl" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="64" y="992" width="910" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="concl_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="concl">
+          <mxGeometry x="0" y="0" width="910" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="concl_chip" value="一句话理解 CLIP" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="concl">
+          <mxGeometry x="10" y="10" width="132" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="concl_tx" value="CLIP 用 4 亿对网页图文做对比学习，把图像塔与文本塔对齐到同一个嵌入空间。文本塔因此变成一个“可迁移的分类器”：换类别只需换 prompt，无需重新训练。&lt;br&gt;下游用法：任意类别 → 模板句 → 文本嵌入；图像嵌入与全部文本嵌入算余弦相似度，softmax 后取最大即完成零样本分类；图像塔也可单独作为视觉 backbone 接线性探测。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="concl">
+          <mxGeometry x="14" y="40" width="882" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="图例：&lt;font color='#8E6BB0'&gt;■&lt;/font&gt; 文本塔　&lt;font color='#6E9B69'&gt;■&lt;/font&gt; 图像塔　&lt;font color='#5B8DB8'&gt;■&lt;/font&gt; 正样本　&lt;font color='#E8A33D'&gt;▭&lt;/font&gt; 流程分组" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="64" y="1136" width="910" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=2;fillColor=none;strokeColor=#E8A33D;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;dashed=1;dashPattern=9 7;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="126" width="930" height="414" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2_chip" value="② Create dataset classifier from label text" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;fillColor=#FFF4E5;strokeColor=#E8A33D;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12.5;fontColor=#8A4B00;fontStyle=1;spacingLeft=12;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="146" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2_sub" value="把 1k 个类名变成 1k 个句子，构造文本分类器" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#5A5F66;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="182" width="700" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2_lbl" value="标签集合（ImageNet 1k 类中的 4 个）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="212" width="420" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab1" value="plane" style="whiteSpace=wrap;html=1;rounded=1;arcSize=10;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A4225;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="238" width="108" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lab2" value="car" style="whiteSpace=wrap;html=1;rounded=1;arcSize=10;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A4225;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="268" width="108" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lab3" value="dog" style="whiteSpace=wrap;html=1;rounded=1;arcSize=10;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A4225;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="298" width="108" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lab4" value="bird" style="whiteSpace=wrap;html=1;rounded=1;arcSize=10;fillColor=#FFF7E9;strokeColor=#E3B778;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A4225;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="328" width="108" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="1240" y="263" width="255" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt_bg" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=6;fillColor=#FAFAFA;strokeColor=#8A8A8A;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="prompt">
+          <mxGeometry x="0" y="0" width="255" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt_tag" value="Prompt Template" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9;fontColor=#B26A00;fontStyle=1;" vertex="1" parent="prompt">
+          <mxGeometry x="10" y="8" width="120" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt_tx" value="“A photo of a {object}.”" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=13;fontColor=#1F2328;fontStyle=1;" vertex="1" parent="prompt">
+          <mxGeometry x="10" y="26" width="235" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="prompt_sub" value="把类名填入 {object}" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9;fontColor=#6B7280;" vertex="1" parent="prompt">
+          <mxGeometry x="10" y="68" width="235" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="text_enc2" value="Text Encoder&lt;br&gt;&lt;font style='font-size:9px'&gt;Transformer&lt;/font&gt;" style="shape=trapezoid;perimeter=trapezoidPerimeter;direction=east;whiteSpace=wrap;html=1;fillColor=#E9E0F5;strokeColor=#8E6BB0;strokeWidth=1.5;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#4A2E6F;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1540" y="248" width="150" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="P1" value="T&lt;sub&gt;1&lt;/sub&gt;&lt;br&gt;&lt;font style='font-size:7.5px'&gt;plane&lt;/font&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1730" y="290" width="52" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="P2" value="T&lt;sub&gt;2&lt;/sub&gt;&lt;br&gt;&lt;font style='font-size:7.5px'&gt;car&lt;/font&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1782" y="290" width="52" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="P3" value="T&lt;sub&gt;3&lt;/sub&gt;&lt;br&gt;&lt;font style='font-size:7.5px'&gt;dog&lt;/font&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1834" y="290" width="52" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="P4" value="T&lt;sub&gt;4&lt;/sub&gt;&lt;br&gt;&lt;font style='font-size:7.5px'&gt;bird&lt;/font&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1886" y="290" width="52" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2_note" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="432" width="860" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2_note_chip" value="为什么要用句子？" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="442" width="132" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="panel2_note_tx" value="预训练时文本塔看到的是完整句子；推理时若只输入单个单词，文本分布与训练不一致（distribution gap），零样本准确率会下降。因此把 1k 个类名都展开成 1k 个句子。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10.2;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="1072" y="472" width="836" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="panel3" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=2;fillColor=none;strokeColor=#E8A33D;strokeWidth=2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;dashed=1;dashPattern=9 7;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="564" width="930" height="686" as="geometry" />
+        </mxCell>
+        <mxCell id="panel3_chip" value="③ Use for zero-shot prediction" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;fillColor=#FFF4E5;strokeColor=#E8A33D;strokeWidth=1.2;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12.5;fontColor=#8A4B00;fontStyle=1;spacingLeft=12;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="584" width="254" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="panel3_sub" value="图像嵌入与文本分类器比相似度，取最大" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#5A5F66;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="620" width="700" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="clf" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#9C7BB8;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="656" width="340" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="clf_lbl" value="文本分类器权重 T&lt;sub&gt;1&lt;/sub&gt; … T&lt;sub&gt;N&lt;/sub&gt;（来自 ②，共 1k 个）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=8.8;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="662" width="320" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="clf1" value="T&lt;sub&gt;1&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="686" width="74" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="clf2" value="T&lt;sub&gt;2&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1682" y="686" width="74" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="clf3" value="T&lt;sub&gt;3&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1764" y="686" width="74" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="clf4" value="T&lt;sub&gt;N&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#F3EDFA;strokeColor=#9C7BB8;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#4A2E6F;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1846" y="686" width="74" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="photo" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="1070" y="775" width="160" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_frame" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#8A8A8A;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="0" y="0" width="160" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_sky" value="" style="whiteSpace=wrap;html=1;fillColor=#DCEFFA;strokeColor=none;strokeWidth=0;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="4" y="4" width="152" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_sun" value="" style="shape=ellipse;whiteSpace=wrap;html=1;rounded=1;arcSize=100;fillColor=#FFD966;strokeColor=none;strokeWidth=0;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="116" y="16" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_m1" value="" style="shape=triangle;whiteSpace=wrap;html=1;fillColor=#A7C7A2;strokeColor=none;strokeWidth=0;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="4" y="44" width="84" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_m2" value="" style="shape=triangle;whiteSpace=wrap;html=1;fillColor=#7FAE7C;strokeColor=none;strokeWidth=0;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="68" y="62" width="76" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_m3" value="" style="shape=triangle;whiteSpace=wrap;html=1;fillColor=#93B98C;strokeColor=none;strokeWidth=0;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="118" y="54" width="38" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_ground" value="" style="whiteSpace=wrap;html=1;fillColor=#CDE3B7;strokeColor=none;strokeWidth=0;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;" vertex="1" parent="photo">
+          <mxGeometry x="4" y="96" width="152" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="photo_cap" value="unseen image x" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=10;fontColor=#6B7280;" vertex="1" parent="photo">
+          <mxGeometry x="0" y="124" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="img_enc2" value="Image Encoder&lt;br&gt;&lt;font style='font-size:9px'&gt;ViT / ResNet&lt;/font&gt;" style="shape=trapezoid;perimeter=trapezoidPerimeter;direction=east;whiteSpace=wrap;html=1;fillColor=#DDEED8;strokeColor=#6E9B69;strokeWidth=1.5;fontFamily=Segoe UI;fontSize=13;fontStyle=1;fontColor=#2F5A2C;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1275" y="770" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="I_one" value="I&lt;sub&gt;1&lt;/sub&gt;" style="whiteSpace=wrap;html=1;fillColor=#EEF6EB;strokeColor=#7FA97B;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#2F5A2C;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1465" y="805" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="logits" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#9AA0A6;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="798" width="340" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="logits_lbl" value="logits（图像嵌入 × 文本权重）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=8.5;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="803" width="320" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" value="&lt;font style='font-size:7.5px'&gt;plane&lt;/font&gt;&lt;br&gt;&lt;b&gt;0.02&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#C9CDD3;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A5F66;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1598" y="822" width="74" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" value="&lt;font style='font-size:7.5px'&gt;car&lt;/font&gt;&lt;br&gt;&lt;b&gt;0.01&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#C9CDD3;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A5F66;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1680" y="822" width="74" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" value="&lt;font style='font-size:7.5px'&gt;dog&lt;/font&gt;&lt;br&gt;&lt;b&gt;0.93&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#E4F2DC;strokeColor=#6E9B69;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#2F5A2C;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1762" y="822" width="74" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lg4" value="&lt;font style='font-size:7.5px'&gt;bird&lt;/font&gt;&lt;br&gt;&lt;b&gt;0.04&lt;/b&gt;" style="whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#C9CDD3;strokeWidth=1;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11.5;fontColor=#5A5F66;spacingLeft=4;spacingRight=4;" vertex="1" parent="1">
+          <mxGeometry x="1844" y="822" width="74" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="" style="whiteSpace=wrap;html=1;rounded=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#5B8C5A;strokeWidth=1.8;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1590" y="926" width="340" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="result_tx" value="A photo of a dog." style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=14.5;fontColor=#2F5A2C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1602" y="934" width="316" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="result_sub" value="argmax → dog（置信度 0.93）" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9;fontColor=#4E6B4A;" vertex="1" parent="1">
+          <mxGeometry x="1602" y="966" width="316" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sim_note" value="相似度 = 归一化图像嵌入 · 归一化文本嵌入；softmax 后取概率最大的类别。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9.5;fontColor=#6B7280;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="938" width="500" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="noteD" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="1060" y="1018" width="420" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="noteD_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="noteD">
+          <mxGeometry x="0" y="0" width="420" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="noteD_chip" value="零样本 = 不训练分类头" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="noteD">
+          <mxGeometry x="10" y="10" width="150" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="noteD_tx" value="• 文本塔把 1k 个类名编码成 1k 个向量，直接当分类器权重&lt;br&gt;• 图像塔只做前向，不做任何微调&lt;br&gt;• 两塔共享同一嵌入空间，相似度可直接点积&lt;br&gt;• 1k 类的文本嵌入可离线缓存，推理只算一次图像塔&lt;br&gt;• 换数据集 = 换一组 prompt，模型不变&lt;br&gt;• 因此 CLIP 可以直接迁移到新任务" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="noteD">
+          <mxGeometry x="12" y="42" width="396" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="noteE" value="" style="group" vertex="1" parent="1">
+          <mxGeometry x="1500" y="1018" width="420" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="noteE_bg" value="" style="whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D8D8D8;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Segoe UI;fontSize=11;fontColor=#1F2328;spacingLeft=4;spacingRight=4;shadow=1;" vertex="1" parent="noteE">
+          <mxGeometry x="0" y="0" width="420" height="208" as="geometry" />
+        </mxCell>
+        <mxCell id="noteE_chip" value="边界与注意" style="whiteSpace=wrap;html=1;rounded=1;arcSize=40;fillColor=#14A3B8;strokeColor=none;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#FFFFFF;fontStyle=1;spacingLeft=4;spacingRight=4;" vertex="1" parent="noteE">
+          <mxGeometry x="10" y="10" width="96" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="noteE_tx" value="• 零样本不是万能：细粒度、抽象、计数任务较弱&lt;br&gt;• 对 prompt 很敏感，模板工程能带来明显提升&lt;br&gt;• 训练数据是网页 alt-text，噪声大、有偏&lt;br&gt;• 训练与测试分布差异大时会显著掉点&lt;br&gt;• 这也是后续 OpenCLIP、SigLIP 等工作改进的方向" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=11;fontColor=#333333;" vertex="1" parent="noteE">
+          <mxGeometry x="12" y="42" width="396" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="图据 Radford et al., “Learning Transferable Visual Models From Natural Language Supervision”, ICML 2021, Fig. 2 重绘 · 供论文阅读笔记使用" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Segoe UI;fontSize=9;fontColor=#8A8F98;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1270" width="1500" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="title_rule" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#1F2328;strokeWidth=2.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="40" y="92" as="sourcePoint" /><mxPoint x="1450" y="92" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="e_tcard1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.14;entryPerimeter=0;" edge="1" parent="1" source="t1card" target="text_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_tcard2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.39;entryPerimeter=0;" edge="1" parent="1" source="t2card" target="text_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_tcard3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.64;entryPerimeter=0;" edge="1" parent="1" source="t3card" target="text_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_tcard4" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.89;entryPerimeter=0;" edge="1" parent="1" source="t4card" target="text_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_tenc_T" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.6;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="text_enc" target="T1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_T1_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="T1" target="m11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_T2_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="T2" target="m12">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_T3_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="T3" target="m13">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_T4_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="T4" target="m14">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_imgcap1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.15;entryPerimeter=0;" edge="1" parent="1" source="t1img" target="img_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_imgcap2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.39;entryPerimeter=0;" edge="1" parent="1" source="t2img" target="img_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_imgcap3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.64;entryPerimeter=0;" edge="1" parent="1" source="t3img" target="img_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_imgcap4" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.88;entryPerimeter=0;" edge="1" parent="1" source="t4img" target="img_enc">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_img_I1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="img_enc" target="I1">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="510" y="420.5" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_img_I2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="img_enc" target="I2">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="510" y="481.5" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_img_I3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="img_enc" target="I3">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="510" y="542.5" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_img_I4" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="img_enc" target="I4">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="510" y="603.5" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_I1_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="I1" target="m11">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_I2_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="I2" target="m21">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_I3_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="I3" target="m31">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_I4_m" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#6B7280;strokeWidth=1.2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="I4" target="m41">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_lab1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.22;entryPerimeter=0;" edge="1" parent="1" source="lab1" target="prompt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_lab2" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.45;entryPerimeter=0;" edge="1" parent="1" source="lab2" target="prompt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_lab3" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.67;entryPerimeter=0;" edge="1" parent="1" source="lab3" target="prompt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_lab4" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.9;entryPerimeter=0;" edge="1" parent="1" source="lab4" target="prompt">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_prompt_enc" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="prompt" target="text_enc2">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_enc2_P" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="text_enc2" target="P1">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_photo_enc" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.4;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="photo" target="img_enc2">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1250" y="835" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="e_enc_I1" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="img_enc2" target="I_one">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_I1_logits" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" edge="1" parent="1" source="I_one" target="logits">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_clf_logits" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="clf" target="logits">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+        <mxCell id="e_logits_result" value="" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=5;strokeColor=#4A4F57;strokeWidth=1.4;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;" edge="1" parent="1" source="logits" target="result">
+          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

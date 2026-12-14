@@ -1,0 +1,1288 @@
+{
+    "schemaVersion": 1,
+    "metadata": {
+        "plugin": "prism-viz",
+        "version": "1.0.0",
+        "title": "Prism",
+        "description": "Prism Localization & Tweaks",
+        "language": "zh-cn",
+        "supportedVersions": "0.8.0",
+        "author": "Home-unknown"
+    },
+    "dict": {
+        "main.js": {
+            "ast": [
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "This block wants to change this note: ",
+                    "target": "此区块想要更改此笔记："
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Blocks are offline by default. These switches let blocks reach the internet. They are independent of the network allowlist above and apply to all notes in this vault.",
+                    "target": "区块默认处于离线状态。这些开关允许区块访问互联网。它们独立于上方的网络允许列表，并适用于此库中的所有笔记。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Vault folders (one per line, e.g. ",
+                    "target": "库文件夹（每行一个，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ") whose files blocks may read with ",
+                    "target": "），区块可以使用以下方式读取其中的文件 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": "Network access from blocks is off by default. Domains listed here (one per line, e.g. ",
+                    "target": "区块的网络访问默认关闭。此处列出的域名（每行一个，例如 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": " or ",
+                    "target": " 或 "
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "appendText",
+                    "source": ") are added to the Content-Security-Policy for scripts, styles, images, fonts and fetch. HTTPS is assumed unless http:// is given.",
+                    "target": "）会被添加到脚本、样式、图片、字体和 fetch 的内容安全策略中。除非指定 http://，否则默认使用 HTTPS。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "button",
+                    "target": "按钮"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "iframe",
+                    "target": "iframe"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "img",
+                    "target": "图片"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "hr",
+                    "target": "hr"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "ul",
+                    "target": "ul"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "li",
+                    "target": "li"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "code",
+                    "target": "code"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "createEl",
+                    "source": "canvas",
+                    "target": "canvas"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Cancel",
+                    "target": "取消"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Show install guide",
+                    "target": "显示安装指南"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setButtonText",
+                    "source": "Replace",
+                    "target": "替换"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "How to install the skill that lets Claude Code and Codex write and fix viz blocks, followed by the changelog.",
+                    "target": "如何安装让 Claude Code 和 Codex 编写和修复 viz 块的技能，随后是更新日志。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Open the install guide and changelog once after Prism is installed or updated.",
+                    "target": "在 Prism 安装或更新后打开一次安装指南和更新日志。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Height in pixels reserved for a block before it reports its size. Blocks size themselves automatically unless they set height=….",
+                    "target": "在块报告其尺寸之前为其预留的高度（像素）。除非设置了 height=…，否则块会自动调整自身尺寸。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Upper limit in pixels for automatically sized blocks.",
+                    "target": "自动调整尺寸的块的高度上限（像素）。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Update rendered blocks live when the theme or light/dark mode changes. When off, blocks use the theme at render time.",
+                    "target": "当主题或浅色/深色模式更改时，实时更新已渲染的块。关闭时，块在渲染时使用当时的主题。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Render blocks only when they scroll near the viewport. Keeps notes with many blocks fast.",
+                    "target": "仅当块滚动到视口附近时才渲染。可让包含大量块的笔记保持流畅。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Write block errors with note path and line numbers to .prism/errors.json so that CLI agents can read and fix them.",
+                    "target": "将块错误（包含笔记路径和行号）写入 .prism/errors.json，以便 CLI 代理读取并修复。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Underline the lines of a block that caused errors or warnings while you edit the note, with the message at the end of the line.",
+                    "target": "在编辑笔记时，为导致错误或警告的块所在行添加下划线，并在行尾显示消息。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "Lets blocks check off tasks, change table cells, add table rows and set properties in their own note, for habit trackers and boards. Each block asks once before its first edit and again after its code changed. Other notes are never changed.",
+                    "target": "允许块在其自身笔记中勾选任务、更改表格单元格、添加表格行和设置属性，适用于习惯追踪器和看板。每个块在首次编辑前会询问一次，代码更改后会再次询问。其他笔记永远不会被更改。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setDesc",
+                    "source": "After a block renders without errors, save a PNG to .prism/snapshots/<hash>.png (index in .prism/snapshots/index.json) so agents can see the result.",
+                    "target": "块渲染无错误后，将 PNG 保存到 .prism/snapshots/<hash>.png（索引位于 .prism/snapshots/index.json），以便代理查看结果。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Online access",
+                    "target": "在线访问"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Agent skill",
+                    "target": "代理技能"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Show changelog after updates",
+                    "target": "更新后显示更新日志"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Default height",
+                    "target": "默认高度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Maximum auto height",
+                    "target": "最大自动高度"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Theme sync",
+                    "target": "主题同步"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Link preview delay",
+                    "target": "链接预览延迟"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Lazy rendering",
+                    "target": "延迟渲染"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Error log",
+                    "target": "错误日志"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Errors in the editor",
+                    "target": "编辑器中的错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Blocks may edit their note",
+                    "target": "块可以编辑其笔记"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Snapshots",
+                    "target": "快照"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Data folders",
+                    "target": "数据文件夹"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setName",
+                    "source": "Network allowlist",
+                    "target": "网络允许列表"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setPlaceholder",
+                    "source": "Insert a Prism starter…",
+                    "target": "插入 Prism 起始模板…"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setText",
+                    "source": "Loading…",
+                    "target": "加载中…"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Reload",
+                    "target": "重新加载"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Export PNG",
+                    "target": "导出 PNG"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Copy as PNG",
+                    "target": "复制为 PNG"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Export SVG",
+                    "target": "导出 SVG"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Export CSV",
+                    "target": "导出 CSV"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Save as .html in vault",
+                    "target": "保存为 .html 到库中"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Copy source",
+                    "target": "复制源"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Copy prompt for agent",
+                    "target": "复制提示词给代理"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTitle",
+                    "source": "Copy errors",
+                    "target": "复制错误"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "setTooltip",
+                    "source": "Reload all blocks to apply",
+                    "target": "重新加载所有块以应用"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Since Acorn 8.0.0, options.ecmaVersion is required.\nDefaulting to 2020, but this will stop working in the future.",
+                    "target": "自 Acorn 8.0.0 起，需要 options.ecmaVersion。\n默认使用 2020，但将来将停止工作。"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: could not write error log",
+                    "target": "Prism：无法写入错误日志"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: no static image for PDF export",
+                    "target": "Prism：没有用于 PDF 导出的静态图像"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: snapshot failed",
+                    "target": "Prism：快照失败"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: could not set the color scheme of a web block",
+                    "target": "Prism：无法设置网页块的颜色方案"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: process metrics unavailable",
+                    "target": "Prism：进程指标不可用"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: could not keep rendering in the background",
+                    "target": "Prism：无法在后台继续渲染"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: could not write render result",
+                    "target": "Prism：无法写入渲染结果"
+                },
+                {
+                    "type": "CallExpression",
+                    "name": "warn",
+                    "source": "Prism: .html files are already handled by another plugin",
+                    "target": ".html 文件已由另一个插件处理"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Clipboard is not available",
+                    "target": "剪贴板不可用"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: image copied",
+                    "target": "Prism：图片已复制"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: obsidian://prism needs a render=<note path> parameter",
+                    "target": "Prism：obsidian://prism 需要 render=<note path> 参数"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: baking blocks …",
+                    "target": "Prism：正在烘焙块 …"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: this note has no viz blocks.",
+                    "target": "Prism：此笔记没有 viz 块。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: the note changed while baking. The images are saved; bake again to link them.",
+                    "target": "Prism：烘焙时笔记已更改。图片已保存；请再次烘焙以链接它们。"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: error log cleared",
+                    "target": "Prism：错误日志已清除"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: this does not look like a Markdown table",
+                    "target": "Prism：这看起来不像 Markdown 表格"
+                },
+                {
+                    "type": "NewExpression",
+                    "name": "Notice",
+                    "source": "Prism: PRISM.md written to the vault root",
+                    "target": "Prism：PRISM.md 已写入库根目录"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "aria-label",
+                    "source": "Refresh",
+                    "target": "刷新"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "prism-http-bar prism-edit-bar",
+                    "target": "prism-http-bar prism-edit-bar"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "prism-tool clickable-icon",
+                    "target": "prism-tool clickable-icon"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "prism-guide-page markdown-rendered",
+                    "target": "prism-guide-page markdown-rendered"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "prism-block prism-web",
+                    "target": "prism-block prism-web"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "prism-frame prism-web-view",
+                    "target": "prism-frame prism-web-view"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "cls",
+                    "source": "setting-item-description prism-online-intro",
+                    "target": "setting-item-description prism-online-intro"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Blocks may call web APIs with prism.http(url, options) and show the results. Requests are sent by Obsidian itself, so the browser's CORS restrictions do not apply.",
+                    "target": "块可以使用 prism.http(url, options) 调用 Web API 并显示结果。请求由 Obsidian 本身发送，因此浏览器的 CORS 限制不适用。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Requests of a block are held until you click \"Run requests\" below it – once per host the block calls, again after every reload. Command-line renders never send requests while this is on.",
+                    "target": "区块的请求会被保留，直到你点击其下方的“运行请求”——每个主机调用一次，每次重新加载后再调用一次。开启此功能时，命令行渲染永远不会发送请求。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "desc",
+                    "source": "Blocks may embed web pages with <iframe>, and ```viz web blocks show a website inline (on desktop in a full browser view).",
+                    "target": "区块可以嵌入带有 <iframe> 的网页，而 ```viz web 区块会内联显示网站（在桌面端以完整浏览器视图显示）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Chart.js 4 (global `Chart`); defaults follow the theme, datasets without colors use the theme palette.",
+                    "target": "Chart.js 4（全局 `Chart`）；默认值遵循主题，没有颜色的数据集使用主题调色板。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "D3 v7 (global `d3`).",
+                    "target": "D3 v7（全局 `d3`）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Mermaid 11 (global `mermaid`); `.mermaid` elements render automatically with theme colors. A block whose body is plain Mermaid text (not HTML) is rendered as a diagram.",
+                    "target": "Mermaid 11（全局 `mermaid`）；`.mermaid` 元素会自动使用主题颜色渲染。如果区块的主体是纯 Mermaid 文本（而非 HTML），则会渲染为图表。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "KaTeX (global `katex`, with mhchem). `$…$`, `$$…$$`, `\\(…\\)` and `\\[…\\]` in the block render as formulas automatically; call `prism.math(element)` after inserting new text with formulas.",
+                    "target": "KaTeX（全局 `katex`，含 mhchem）。区块中的 `$…$`、`$$…$$`、`\\(…\\)` 和 `\\[…\\]` 会自动渲染为公式；在插入带有公式的新文本后，调用 `prism.math(element)`。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "three.js (global `THREE`, includes `THREE.OrbitControls`).",
+                    "target": "three.js（全局 `THREE`，包含 `THREE.OrbitControls`）。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "KPIs, chart and recent notes via prism.notes()",
+                    "target": "通过 prism.notes() 显示 KPI、图表和最近笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Themed SVG boxes and arrows",
+                    "target": "主题化 SVG 框和箭头"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Notes on a timeline by frontmatter date",
+                    "target": "按 frontmatter 日期在时间线上显示笔记"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Doughnut chart of a frontmatter field (Chart.js)",
+                    "target": "frontmatter 字段的环形图（Chart.js）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Markdown table + declarative chart (no code), updates when the table changes",
+                    "target": "Markdown 表格 + 声明式图表（无代码），表格变化时自动更新"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "KaTeX display formula, offline",
+                    "target": "KaTeX 显示公式，离线可用"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "description",
+                    "source": "Minimal viz block",
+                    "target": "极简可视化块"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "label",
+                    "source": "By label",
+                    "target": "按标签"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "The block tried to navigate away from its content; navigation is not allowed.",
+                    "target": "该块尝试从其内容中导航离开；不允许导航。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Too many messages from the block; some were dropped.",
+                    "target": "来自该块的消息过多；部分消息已被丢弃。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "message",
+                    "source": "Auto-height stopped: content grows with the frame (100vh or height:100%?). Use a fixed height=… or avoid viewport units.",
+                    "target": "自动高度已停止：内容随框架增长（100vh 或 height:100%？）。请使用固定 height=… 或避免使用视口单位。"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Prism chart",
+                    "target": "Prism 图表"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "API requests",
+                    "target": "API 请求"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Ask before sending requests",
+                    "target": "发送请求前询问"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Web pages",
+                    "target": "网页"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Dashboard from notes",
+                    "target": "从笔记生成仪表盘"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Architecture diagram",
+                    "target": "架构图"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Timeline",
+                    "target": "时间线"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Chart from frontmatter",
+                    "target": "从前置元数据生成图表"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Chart from a table in this note",
+                    "target": "从此笔记中的表格生成图表"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Formula (LaTeX)",
+                    "target": "公式（LaTeX）"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Blank block",
+                    "target": "空白块"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Insert starter",
+                    "target": "插入起始模板"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Insert chart for the table under the cursor",
+                    "target": "为光标下的表格插入图表"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Open gallery",
+                    "target": "打开图库"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Install agent skill",
+                    "target": "安装代理技能"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Show changelog",
+                    "target": "显示更新日志"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Generate agent rules",
+                    "target": "生成代理规则"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Bake blocks as images",
+                    "target": "将块烘焙为图像"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Remove baked images",
+                    "target": "移除已烘焙的图像"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Reload all blocks",
+                    "target": "重新加载所有块"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "name",
+                    "source": "Clear error log",
+                    "target": "清除错误日志"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "\n</head>\n<body>\n",
+                    "target": "\n</head>\n<body>\n"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "\n</body>\n</html>\n",
+                    "target": "\n</body>\n</html>\n"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Run requests",
+                    "target": "运行请求"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Allow edits",
+                    "target": "允许编辑"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Don't allow",
+                    "target": "不允许"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Prism",
+                    "target": "Prism"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Copy fix prompt for agent",
+                    "target": "复制修复提示词给代理"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Prism gallery",
+                    "target": "Prism 图库"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Open Prism settings",
+                    "target": "打开 Prism 设置"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "Web page",
+                    "target": "网页"
+                },
+                {
+                    "type": "ObjectProperty",
+                    "name": "text",
+                    "source": "You can undo this at any time; it applies to all blocks immediately.",
+                    "target": "你可以随时撤销此操作；它会立即应用于所有块。"
+                }
+            ],
+            "regex": [
+                {
+                    "source": "appendText(\"This block wants to change this note: \")",
+                    "target": "appendText(\"This block wants to change this note: \")"
+                },
+                {
+                    "source": "setTitle(\"Export PNG\")",
+                    "target": "setTitle(\"Export PNG\")"
+                },
+                {
+                    "source": "setTitle(\"Copy as PNG\")",
+                    "target": "setTitle(\"Copy as PNG\")"
+                },
+                {
+                    "source": "setTitle(`Record video (${ni} s)`)",
+                    "target": "setTitle(`Record video (${ni} s)`)"
+                },
+                {
+                    "source": "setTitle(\"Export SVG\")",
+                    "target": "setTitle(\"Export SVG\")"
+                },
+                {
+                    "source": "setTitle(\"Export CSV\")",
+                    "target": "setTitle(\"Export CSV\")"
+                },
+                {
+                    "source": "setTitle(\"Save as .html in vault\")",
+                    "target": "setTitle(\"Save as .html in vault\")"
+                },
+                {
+                    "source": "setTitle(\"Copy source\")",
+                    "target": "setTitle(\"Copy source\")"
+                },
+                {
+                    "source": "setTitle(\"Copy prompt for agent\")",
+                    "target": "setTitle(\"Copy prompt for agent\")"
+                },
+                {
+                    "source": "setTitle(\"Copy errors\")",
+                    "target": "setTitle(\"Copy errors\")"
+                },
+                {
+                    "source": "Notice(\"Clipboard is not available\")",
+                    "target": "Notice(\"Clipboard is not available\")"
+                },
+                {
+                    "source": "Notice(`This block wants to read data files from ${n}, which is not an allowed data folder.`,[[`Allow ${n}`,()=>{this.plugin.allowDataFolder(t).then(()=>{this.hideNotice(),new T.Notice(`Prism: data folder ${t} allowed`)",
+                    "target": "Notice(`This block wants to read data files from ${n}, which is not an allowed data folder.`,[[`Allow ${n}`,()=>{this.plugin.allowDataFolder(t).then(()=>{this.hideNotice(),new T.Notice(`Prism: data folder ${t} allowed`)"
+                },
+                {
+                    "source": "Notice(`Prism could not build this block: ${o}`)",
+                    "target": "Notice(`Prism could not build this block: ${o}`)"
+                },
+                {
+                    "source": "Notice(\"This block is not responding.\",[[\"Stop\",()=>this.stop()],[\"Keep waiting\",()=>this.hideNotice()]]))},si);this.readyTimer=i}promote(t){t===this.iframe&&(t.removeClass(\"is-pending\")",
+                    "target": "Notice(\"This block is not responding.\",[[\"Stop\",()=>this.stop()],[\"Keep waiting\",()=>this.hideNotice()]]))},si);this.readyTimer=i}promote(t){t===this.iframe&&(t.removeClass(\"is-pending\")"
+                },
+                {
+                    "source": "Notice(`Saved ${i}. Embed link copied: ![[${a}]]`)",
+                    "target": "Notice(`Saved ${i}. Embed link copied: ![[${a}]]`)"
+                },
+                {
+                    "source": "Notice(`Saved ${i}. Embed with ![[${a}]]`)",
+                    "target": "Notice(`Saved ${i}. Embed with ![[${a}]]`)"
+                },
+                {
+                    "source": "Notice(`Prism: recording failed (${s instanceof Error?s.message:String(s)})`)",
+                    "target": "Notice(`Prism: recording failed (${s instanceof Error?s.message:String(s)})`)"
+                },
+                {
+                    "source": "Notice(`Saved ${s}`)",
+                    "target": "Notice(`Saved ${s}`)"
+                },
+                {
+                    "source": "Notice(`Prism export failed: ${n instanceof Error?n.message:String(n)}`)",
+                    "target": "Notice(`Prism export failed: ${n instanceof Error?n.message:String(n)}`)"
+                },
+                {
+                    "source": "Notice(`Saved ${n}`)",
+                    "target": "Notice(`Saved ${n}`)"
+                },
+                {
+                    "source": "Notice(`Prism export failed: ${t instanceof Error?t.message:String(t)}`)",
+                    "target": "Notice(`Prism export failed: ${t instanceof Error?t.message:String(t)}`)"
+                },
+                {
+                    "source": "Notice(\"Prism: image copied\")",
+                    "target": "Notice(\"Prism: image copied\")"
+                },
+                {
+                    "source": "Notice(`Prism: could not copy the image (${t instanceof Error?t.message:String(t)})`)",
+                    "target": "Notice(`Prism: could not copy the image (${t instanceof Error?t.message:String(t)})`)"
+                },
+                {
+                    "source": "setText(`Could not load (${X.errorDescription||X.errorCode})`)",
+                    "target": "setText(`Could not load (${X.errorDescription||X.errorCode})`)"
+                },
+                {
+                    "source": "setName(\"Online access\")",
+                    "target": "setName(\"Online access\")"
+                },
+                {
+                    "source": "appendText(\"Blocks are offline by default. These switches let blocks reach the internet. They are independent of the network allowlist above and apply to all notes in this vault.\")",
+                    "target": "appendText(\"Blocks are offline by default. These switches let blocks reach the internet. They are independent of the network allowlist above and apply to all notes in this vault.\")"
+                },
+                {
+                    "source": "setText(`${i} \"${r.name}\"?`)",
+                    "target": "setText(`${i} \"${r.name}\"?`)"
+                },
+                {
+                    "source": "setName(\"Agent skill\")",
+                    "target": "setName(\"Agent skill\")"
+                },
+                {
+                    "source": "setDesc(\"How to install the skill that lets Claude Code and Codex write and fix viz blocks, followed by the changelog.\")",
+                    "target": "setDesc(\"How to install the skill that lets Claude Code and Codex write and fix viz blocks, followed by the changelog.\")"
+                },
+                {
+                    "source": "setButtonText(\"Show install guide\")",
+                    "target": "setButtonText(\"Show install guide\")"
+                },
+                {
+                    "source": "setName(\"Show changelog after updates\")",
+                    "target": "setName(\"Show changelog after updates\")"
+                },
+                {
+                    "source": "setDesc(\"Open the install guide and changelog once after Prism is installed or updated.\")",
+                    "target": "setDesc(\"Open the install guide and changelog once after Prism is installed or updated.\")"
+                },
+                {
+                    "source": "setName(\"Default height\")",
+                    "target": "setName(\"Default height\")"
+                },
+                {
+                    "source": "setName(\"Maximum auto height\")",
+                    "target": "setName(\"Maximum auto height\")"
+                },
+                {
+                    "source": "setDesc(\"Upper limit in pixels for automatically sized blocks.\")",
+                    "target": "setDesc(\"Upper limit in pixels for automatically sized blocks.\")"
+                },
+                {
+                    "source": "setName(\"Theme sync\")",
+                    "target": "setName(\"Theme sync\")"
+                },
+                {
+                    "source": "setDesc(\"Update rendered blocks live when the theme or light/dark mode changes. When off, blocks use the theme at render time.\")",
+                    "target": "setDesc(\"Update rendered blocks live when the theme or light/dark mode changes. When off, blocks use the theme at render time.\")"
+                },
+                {
+                    "source": "setName(\"Link preview delay\")",
+                    "target": "setName(\"Link preview delay\")"
+                },
+                {
+                    "source": "setDesc(`How long the pointer rests on a note link inside a block before its page preview opens: ${p===0?\"at once\":`${(p/1e3).toLocaleString(void 0,{maximumFractionDigits:1})} s`}. Moving away earlier opens nothing.`)",
+                    "target": "setDesc(`How long the pointer rests on a note link inside a block before its page preview opens: ${p===0?\"at once\":`${(p/1e3).toLocaleString(void 0,{maximumFractionDigits:1})} s`}. Moving away earlier opens nothing.`)"
+                },
+                {
+                    "source": "setName(\"Lazy rendering\")",
+                    "target": "setName(\"Lazy rendering\")"
+                },
+                {
+                    "source": "setDesc(\"Render blocks only when they scroll near the viewport. Keeps notes with many blocks fast.\")",
+                    "target": "setDesc(\"Render blocks only when they scroll near the viewport. Keeps notes with many blocks fast.\")"
+                },
+                {
+                    "source": "setName(\"Error log\")",
+                    "target": "setName(\"Error log\")"
+                },
+                {
+                    "source": "setDesc(\"Write block errors with note path and line numbers to .prism/errors.json so that CLI agents can read and fix them.\")",
+                    "target": "setDesc(\"Write block errors with note path and line numbers to .prism/errors.json so that CLI agents can read and fix them.\")"
+                },
+                {
+                    "source": "setName(\"Errors in the editor\")",
+                    "target": "setName(\"Errors in the editor\")"
+                },
+                {
+                    "source": "setDesc(\"Underline the lines of a block that caused errors or warnings while you edit the note, with the message at the end of the line.\")",
+                    "target": "setDesc(\"Underline the lines of a block that caused errors or warnings while you edit the note, with the message at the end of the line.\")"
+                },
+                {
+                    "source": "setName(\"Blocks may edit their note\")",
+                    "target": "setName(\"Blocks may edit their note\")"
+                },
+                {
+                    "source": "setDesc(\"Lets blocks check off tasks, change table cells, add table rows and set properties in their own note, for habit trackers and boards. Each block asks once before its first edit and again after its code changed. Other notes are never changed.\")",
+                    "target": "setDesc(\"Lets blocks check off tasks, change table cells, add table rows and set properties in their own note, for habit trackers and boards. Each block asks once before its first edit and again after its code changed. Other notes are never changed.\")"
+                },
+                {
+                    "source": "setDesc(\"After a block renders without errors, save a PNG to .prism/snapshots/<hash>.png (index in .prism/snapshots/index.json) so agents can see the result.\")",
+                    "target": "setDesc(\"After a block renders without errors, save a PNG to .prism/snapshots/<hash>.png (index in .prism/snapshots/index.json) so agents can see the result.\")"
+                },
+                {
+                    "source": "setName(\"Data folders\")",
+                    "target": "setName(\"Data folders\")"
+                },
+                {
+                    "source": "appendText(\"Vault folders (one per line, e.g. \")",
+                    "target": "appendText(\"Vault folders (one per line, e.g. \")"
+                },
+                {
+                    "source": "appendText(\") whose files blocks may read with \")",
+                    "target": "appendText(\") whose files blocks may read with \")"
+                },
+                {
+                    "source": "appendText(\". Read-only; only .csv, .tsv, .json, .geojson, .yaml, .yml and .txt; hidden files and notes are never readable. Empty = off.\")",
+                    "target": "appendText(\". Read-only; only .csv, .tsv, .json, .geojson, .yaml, .yml and .txt; hidden files and notes are never readable. Empty = off.\")"
+                },
+                {
+                    "source": "setName(\"Network allowlist\")",
+                    "target": "setName(\"Network allowlist\")"
+                },
+                {
+                    "source": "appendText(\"Network access from blocks is off by default. Domains listed here (one per line, e.g. \")",
+                    "target": "appendText(\"Network access from blocks is off by default. Domains listed here (one per line, e.g. \")"
+                },
+                {
+                    "source": "appendText(\" or \")",
+                    "target": "appendText(\" or \")"
+                },
+                {
+                    "source": "appendText(\") are added to the Content-Security-Policy for scripts, styles, images, fonts and fetch. HTTPS is assumed unless http:// is given.\")",
+                    "target": "appendText(\") are added to the Content-Security-Policy for scripts, styles, images, fonts and fetch. HTTPS is assumed unless http:// is given.\")"
+                },
+                {
+                    "source": "setTooltip(\"Reload all blocks to apply\")",
+                    "target": "setTooltip(\"Reload all blocks to apply\")"
+                },
+                {
+                    "source": "Notice(\"Prism: obsidian://prism needs a render=<note path> parameter\")",
+                    "target": "Notice(\"Prism: obsidian://prism needs a render=<note path> parameter\")"
+                },
+                {
+                    "source": "Notice(\"Prism: this note has no viz blocks.\")",
+                    "target": "Notice(\"Prism: this note has no viz blocks.\")"
+                },
+                {
+                    "source": "Notice(`Prism: baked ${d.length} block(s). Not baked (errors or no image): ${h.join(\", \")}`)",
+                    "target": "Notice(`Prism: baked ${d.length} block(s). Not baked (errors or no image): ${h.join(\", \")}`)"
+                },
+                {
+                    "source": "Notice(`Prism: baked ${d.length} block(s). The images show wherever Prism does not run.`)",
+                    "target": "Notice(`Prism: baked ${d.length} block(s). The images show wherever Prism does not run.`)"
+                },
+                {
+                    "source": "Notice(\"Prism: the note changed while baking. The images are saved; bake again to link them.\")",
+                    "target": "Notice(\"Prism: the note changed while baking. The images are saved; bake again to link them.\")"
+                },
+                {
+                    "source": "Notice(`Prism: baking failed (${s instanceof Error?s.message:String(s)})`)",
+                    "target": "Notice(`Prism: baking failed (${s instanceof Error?s.message:String(s)})`)"
+                },
+                {
+                    "source": "Notice(`Saved ${o}. Embed link copied: ![[${l}]]`)",
+                    "target": "Notice(`Saved ${o}. Embed link copied: ![[${l}]]`)"
+                },
+                {
+                    "source": "Notice(`Saved ${o}. Embed with ![[${l}]]`)",
+                    "target": "Notice(`Saved ${o}. Embed with ![[${l}]]`)"
+                },
+                {
+                    "source": "Notice(`Prism: reloaded ${this.frames.size} block(s)`)",
+                    "target": "Notice(`Prism: reloaded ${this.frames.size} block(s)`)"
+                },
+                {
+                    "source": "Notice(\"Prism: error log cleared\")",
+                    "target": "Notice(\"Prism: error log cleared\")"
+                },
+                {
+                    "source": "Notice(\"Prism: this does not look like a Markdown table\")",
+                    "target": "Notice(\"Prism: this does not look like a Markdown table\")"
+                },
+                {
+                    "source": "Notice(`Prism: chart inserted for table ^${f}`)",
+                    "target": "Notice(`Prism: chart inserted for table ^${f}`)"
+                },
+                {
+                    "source": "Notice(\"Prism: PRISM.md written to the vault root\")",
+                    "target": "Notice(\"Prism: PRISM.md written to the vault root\")"
+                },
+                {
+                    "source": "textContent=`${i[f]}: ${n(c)}`",
+                    "target": "textContent=`${i[f]}: ${n(c)}`"
+                },
+                {
+                    "source": "textContent=`${k.kind===\"percent\"?y:\"\"}${C} ${o?`",
+                    "target": "textContent=`${k.kind===\"percent\"?y:\"\"}${C} ${o?`"
+                },
+                {
+                    "source": "textContent=`${w.name} ${m.format(w.value)}`",
+                    "target": "textContent=`${w.name} ${m.format(w.value)}`"
+                },
+                {
+                    "source": "textContent=`${o(m.page.cpu/s,\"number\",1)} %`",
+                    "target": "textContent=`${o(m.page.cpu/s,\"number\",1)} %`"
+                },
+                {
+                    "source": "description:\"Chart.js 4 (global `Chart`); defaults follow the theme, datasets without colors use the theme palette.\"",
+                    "target": "description:\"Chart.js 4 (global `Chart`); defaults follow the theme, datasets without colors use the theme palette.\""
+                },
+                {
+                    "source": "description:\"D3 v7 (global `d3`).\"",
+                    "target": "description:\"D3 v7 (global `d3`).\""
+                },
+                {
+                    "source": "description:\"Mermaid 11 (global `mermaid`); `.mermaid` elements render automatically with theme colors. A block whose body is plain Mermaid text (not HTML) is rendered as a diagram.\"",
+                    "target": "description:\"Mermaid 11 (global `mermaid`); `.mermaid` elements render automatically with theme colors. A block whose body is plain Mermaid text (not HTML) is rendered as a diagram.\""
+                },
+                {
+                    "source": "description:\"three.js (global `THREE`, includes `THREE.OrbitControls`).\"",
+                    "target": "description:\"three.js (global `THREE`, includes `THREE.OrbitControls`).\""
+                },
+                {
+                    "source": "textContent = \"Fehler: \"",
+                    "target": "textContent = \"Fehler: \""
+                },
+                {
+                    "source": "text:`<!DOCTYPE html>\n<html lang=\"en\" class=\"theme-${l}\" data-theme=\"${l}\">\n<head>\n`",
+                    "target": "text:`<!DOCTYPE html>\n<html lang=\"en\" class=\"theme-${l}\" data-theme=\"${l}\">\n<head>\n`"
+                },
+                {
+                    "source": "text:`\n</head>\n<body>\n`",
+                    "target": "text:`\n</head>\n<body>\n`"
+                },
+                {
+                    "source": "text:`\n</body>\n</html>\n`",
+                    "target": "text:`\n</body>\n</html>\n`"
+                },
+                {
+                    "source": "text:\"Run requests\"",
+                    "target": "text:\"Run requests\""
+                },
+                {
+                    "source": "text:`${a.slice(0,o.index).trimEnd()}${l}\n${s}${a.slice(o.index)}`",
+                    "target": "text:`${a.slice(0,o.index).trimEnd()}${l}\n${s}${a.slice(o.index)}`"
+                },
+                {
+                    "source": "text:\"Allow edits\"",
+                    "target": "text:\"Allow edits\""
+                },
+                {
+                    "source": "text:\"Don't allow\"",
+                    "target": "text:\"Don't allow\""
+                },
+                {
+                    "source": "text:`line ${o.line}`",
+                    "target": "text:`line ${o.line}`"
+                },
+                {
+                    "source": "text:\"Copy fix prompt for agent\"",
+                    "target": "text:\"Copy fix prompt for agent\""
+                },
+                {
+                    "source": "name:\"Prism chart\"",
+                    "target": "name:\"Prism chart\""
+                },
+                {
+                    "source": "text:\"Prism gallery\"",
+                    "target": "text:\"Prism gallery\""
+                },
+                {
+                    "source": "text:`Web pages are off. This block wants to show ${new URL(s.url).host}.`",
+                    "target": "text:`Web pages are off. This block wants to show ${new URL(s.url).host}.`"
+                },
+                {
+                    "source": "text:\"Open Prism settings\"",
+                    "target": "text:\"Open Prism settings\""
+                },
+                {
+                    "source": "text:\"Web page\"",
+                    "target": "text:\"Web page\""
+                },
+                {
+                    "source": "name:\"API requests\"",
+                    "target": "name:\"API requests\""
+                },
+                {
+                    "source": "name:\"Ask before sending requests\"",
+                    "target": "name:\"Ask before sending requests\""
+                },
+                {
+                    "source": "name:\"Web pages\"",
+                    "target": "name:\"Web pages\""
+                },
+                {
+                    "source": "text:`Please read what this means before you ${r.risky?\"switch it on\":\"switch it off\"}:`",
+                    "target": "text:`Please read what this means before you ${r.risky?\"switch it on\":\"switch it off\"}:`"
+                },
+                {
+                    "source": "text:\"You can undo this at any time; it applies to all blocks immediately.\"",
+                    "target": "text:\"You can undo this at any time; it applies to all blocks immediately.\""
+                },
+                {
+                    "source": "textContent = \"No notes found.\"",
+                    "target": "textContent = \"No notes found.\""
+                },
+                {
+                    "source": "name:\"Dashboard from notes\"",
+                    "target": "name:\"Dashboard from notes\""
+                },
+                {
+                    "source": "description:\"KPIs, chart and recent notes via prism.notes()\"",
+                    "target": "description:\"KPIs, chart and recent notes via prism.notes()\""
+                },
+                {
+                    "source": "name:\"Architecture diagram\"",
+                    "target": "name:\"Architecture diagram\""
+                },
+                {
+                    "source": "description:\"Themed SVG boxes and arrows\"",
+                    "target": "description:\"Themed SVG boxes and arrows\""
+                },
+                {
+                    "source": "description:\"Notes on a timeline by frontmatter date\"",
+                    "target": "description:\"Notes on a timeline by frontmatter date\""
+                },
+                {
+                    "source": "name:\"Chart from frontmatter\"",
+                    "target": "name:\"Chart from frontmatter\""
+                },
+                {
+                    "source": "description:\"Doughnut chart of a frontmatter field (Chart.js)\"",
+                    "target": "description:\"Doughnut chart of a frontmatter field (Chart.js)\""
+                },
+                {
+                    "source": "name:\"Chart from a table in this note\"",
+                    "target": "name:\"Chart from a table in this note\""
+                },
+                {
+                    "source": "description:\"Markdown table + declarative chart (no code), updates when the table changes\"",
+                    "target": "description:\"Markdown table + declarative chart (no code), updates when the table changes\""
+                },
+                {
+                    "source": "name:\"Formula (LaTeX)\"",
+                    "target": "name:\"Formula (LaTeX)\""
+                },
+                {
+                    "source": "description:\"KaTeX display formula, offline\"",
+                    "target": "description:\"KaTeX display formula, offline\""
+                },
+                {
+                    "source": "name:\"Blank block\"",
+                    "target": "name:\"Blank block\""
+                },
+                {
+                    "source": "description:\"Minimal viz block\"",
+                    "target": "description:\"Minimal viz block\""
+                },
+                {
+                    "source": "name:\"Insert starter\"",
+                    "target": "name:\"Insert starter\""
+                },
+                {
+                    "source": "name:\"Insert chart for the table under the cursor\"",
+                    "target": "name:\"Insert chart for the table under the cursor\""
+                },
+                {
+                    "source": "name:\"Open gallery\"",
+                    "target": "name:\"Open gallery\""
+                },
+                {
+                    "source": "name:\"Install agent skill\"",
+                    "target": "name:\"Install agent skill\""
+                },
+                {
+                    "source": "name:\"Show changelog\"",
+                    "target": "name:\"Show changelog\""
+                },
+                {
+                    "source": "name:\"Generate agent rules\"",
+                    "target": "name:\"Generate agent rules\""
+                },
+                {
+                    "source": "name:\"Bake blocks as images\"",
+                    "target": "name:\"Bake blocks as images\""
+                },
+                {
+                    "source": "name:\"Remove baked images\"",
+                    "target": "name:\"Remove baked images\""
+                },
+                {
+                    "source": "name:\"Reload all blocks\"",
+                    "target": "name:\"Reload all blocks\""
+                },
+                {
+                    "source": "name:\"Clear error log\"",
+                    "target": "name:\"Clear error log\""
+                }
+            ]
+        }
+    }
+}

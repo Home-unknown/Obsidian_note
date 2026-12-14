@@ -1,0 +1,22 @@
+# 大型安装包 / 数据集（不随仓库上传，官方来源见 软件与资源来源.md）
+快速入门PyTorch/安装包/pycharm-2026.2.2.exe
+快速入门PyTorch/安装包/python-3.12.7-amd64.exe
+快速入门PyTorch/安装包/cifar-10-python.tar.gz
+快速入门C++/安装包/EasyX_Help.chm
+
+# 同步工具 / 临时目录
+.verysync/
+_tmp_tp/
+
+# Obsidian 本地工作区状态与回收站
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.trash/
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+
+# 含个人凭据的文件（保留在本地，不随仓库上传）
+**/.obsidian/plugins/i18n/data.json
+Obsidian & Notion/Plugins的使用/i18n.md

@@ -1,0 +1,364 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="5FqOVry3iFs601aKMpEk">
+    <mxGraphModel dx="1741" dy="1165" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2640" math="1" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-114" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="260" width="791" x="494" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-76" parent="1" style="shape=corner;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#3399FF;rotation=90;dx=20;dy=20;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="850.5" y="1584" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="228" width="360" x="50" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;arcSize=40;" value="" vertex="1">
+          <mxGeometry height="70" width="157" x="1111" y="276.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="" vertex="1">
+          <mxGeometry height="322" width="560" x="1315" y="668" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;arcSize=11;" value="" vertex="1">
+          <mxGeometry height="220" width="560" x="1315" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="gQBC7eh3gTV_ghqgJiP9-3" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;size=0.5;rotation=-90;" value="" vertex="1">
+          <mxGeometry height="90" width="30" x="757" y="383" as="geometry" />
+        </mxCell>
+        <mxCell id="gQBC7eh3gTV_ghqgJiP9-5" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;size=0.5;rotation=-90;" value="" vertex="1">
+          <mxGeometry height="240" width="30" x="972" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="gQBC7eh3gTV_ghqgJiP9-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(15, 15, 15); font-family: MJX-TEX-ZERO, serif; font-size: 11.312px; text-align: left; caret-color: rgb(15, 15, 15); white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;中心位置差异&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="742" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="gQBC7eh3gTV_ghqgJiP9-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="形状/多样性差异" vertex="1">
+          <mxGeometry height="30" width="90" x="942" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="gQBC7eh3gTV_ghqgJiP9-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;协方差 (Covariance)：&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="190" x="1315" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="gQBC7eh3gTV_ghqgJiP9-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;方差 (Variance)：&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="1345" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-3" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;line-height: 100%;&quot;&gt;$$\operatorname{Cov}(X,Y) = \mathbb{E}\left[(X-\mathbb{E}[X])(Y-\mathbb{E}[Y])\right] = \mathbb{E}[XY]-\mathbb{E}[X]\mathbb{E}[Y]$$&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="380" x="1485" y="392" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-4" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\operatorname{Cov}(X,Y) = \frac{1}{n}\sum_{i=1}^{n}(x_i-\mu_X)(y_i-\mu_Y)$$" vertex="1">
+          <mxGeometry height="70" width="270" x="1485" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-6" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\operatorname{Var}(X) = \mathbb{E}\left[(X-\mathbb{E}[X])^2\right] = \mathbb{E}[X^2]-\left(\mathbb{E}[X]\right)^2$$" vertex="1">
+          <mxGeometry height="70" width="320" x="1485" y="499" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-7" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\sigma^2 = \frac{1}{n}\sum_{i=1}^{n}(x_i-\mu)^2$$" vertex="1">
+          <mxGeometry height="90" width="270" x="1485" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-9" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;$$FID = \|\mu_r-\mu_g\|^2 + \operatorname{Tr}\!\left(\Sigma_r+\Sigma_g-2\left(\Sigma_r^{1/2}\Sigma_g\Sigma_r^{1/2}\right)^{\frac{1}{2}}\right)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="505" x="637" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px; text-align: left;&quot;&gt;$$\Sigma_r$$&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="1099" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="：real image" vertex="1">
+          <mxGeometry height="30" width="90" x="1149" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 20px; text-align: left;&quot;&gt;$$\Sigma_g$$&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="80" x="1099" y="303" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="：generated image" vertex="1">
+          <mxGeometry height="30" width="120" x="1149" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;矩阵的迹 (Trace) 是 方阵A 主对角线上各元素之和&lt;b style=&quot;&quot;&gt;:&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="310" x="1314" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-18" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\operatorname{Tr}(A) =\sum_{i=1}^{n}a_{ii} =a_{11}+a_{22}+\cdots+a_{nn}$$" vertex="1">
+          <mxGeometry height="90" width="280" x="1625" y="668" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-23" parent="1" style="text;whiteSpace=wrap;html=1;" value="\[&#13;&#10;A=\begin{pmatrix}&#13;&#10;\color{red}{1} &amp; 2 &amp; 3\\&#13;&#10;4 &amp; \color{red}{5} &amp; 6\\&#13;&#10;7 &amp; 8 &amp; \color{red}{9}&#13;&#10;\end{pmatrix}&#13;&#10;\]" vertex="1">
+          <mxGeometry height="100" width="140" x="1355" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-24" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\quad\Rightarrow\quad \operatorname{Tr}(A)=1+5+9=15$$" vertex="1">
+          <mxGeometry height="60" width="240" x="1458" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="例如：" vertex="1">
+          <mxGeometry height="30" width="60" x="1315" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-27" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;corner-shape: superellipse(1.5); --dsw-elevation-stroke: 0 0 0 .5px #00000029; --dsw-elevation-panel: 0 0 0 .5px #00000029, 0 3px 8px 0 #00000008, 0 0 16px 0 #00000005; --dsw-elevation-prominent: 0 0 0 .5px #00000029, 0 3px 8px 0 #0000000a, 0 0 20px 0 #0000000d; --dsw-elevation-soft: 0 0 0 .5px #00000029, 0 4px 16px 0 #00000008, 0 0 24px 0 #00000008; color: rgb(15, 17, 21); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Hiragino Sans GB&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Helvetica, Arial, sans-serif, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Hiragino Sans GB&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Helvetica, Arial, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;矩阵的迹等于它的所有特征值之和：&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="1327" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-28" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\operatorname{Tr}(A)=a_{11}+a_{22}+\cdots+a_{nn}=\lambda_1+\lambda_2+\cdots+\lambda_n$$" vertex="1">
+          <mxGeometry height="60" width="350" x="1548" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-29" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\operatorname{Tr}(B)=\operatorname{Tr}(P^{-1}AP)=\operatorname{Tr}(A)$$&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="230" x="1485" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-30" parent="1" style="text;whiteSpace=wrap;html=1;" value="对同一个线性变换 \(T\)，在不同基下矩阵分别为 \(A\) 和 \(B=P^{-1}AP\)，则：" vertex="1">
+          <mxGeometry height="40" width="420" x="1327" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-31" parent="1" style="text;whiteSpace=wrap;html=1;" value="因此，迹等于特征值之和，是&lt;b&gt;线性变换本身固有的量&lt;/b&gt;，与所选基无关。&lt;div&gt;特征值、行列式也同样是相似不变量。&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="380" x="1327" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;line-height: 150%; font-size: 17px;&quot;&gt;&lt;b&gt;为什么用矩阵的迹：&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;1）迹具有相似不变性，不依赖所选基&lt;br&gt;2）线性：\(\operatorname{Tr}(A+B)=\operatorname{Tr}A+\operatorname{Tr}B\)&lt;br&gt;3）循环性：\(\operatorname{Tr}(ABC)=\operatorname{Tr}(BCA)=\operatorname{Tr}(CAB)\)&lt;br&gt;4）高维 FID 的协方差项是 Bures 项，用迹表示。&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="196" width="320" x="70" y="452" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-38" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;\[&lt;br/&gt;&lt;br&gt;\Sigma=\operatorname{Cov}(X)&lt;br/&gt;&lt;br&gt;=\mathbb{E}\left[&lt;br/&gt;&lt;br&gt;{\color{red}(X-\mu)}{\color{blue}(X-\mu)^T}&lt;br/&gt;&lt;br&gt;\right]&lt;br/&gt;&lt;br&gt;\]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="320" x="652" y="1282" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-39" parent="1" style="text;whiteSpace=wrap;html=1;" value="\[&lt;br/&gt;&lt;br&gt;X=\begin{pmatrix}&lt;br/&gt;&lt;br&gt;X_1\\&lt;br/&gt;&lt;br&gt;X_2\\&lt;br/&gt;&lt;br&gt;\vdots\\&lt;br/&gt;&lt;br&gt;X_n&lt;br/&gt;&lt;br&gt;\end{pmatrix}&lt;br&gt;\]" vertex="1">
+          <mxGeometry height="130" width="220" x="540" y="1171" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-42" parent="1" style="text;whiteSpace=wrap;html=1;" value="\[&#13;&#10;\mu=\begin{pmatrix}&#13;&#10;\mu_1\\&#13;&#10;\mu_2\\&#13;&#10;\vdots\\&#13;&#10;\mu_n&#13;&#10;\end{pmatrix}&#13;&#10;\]" vertex="1">
+          <mxGeometry height="130" width="100" x="755" y="1171" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;协方差矩阵：&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="540" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;均值：&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="703" y="1214" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-45" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;\[&lt;br/&gt;&lt;br&gt;\Sigma=\operatorname{Cov}(X)&lt;br/&gt;&lt;br&gt;=\mathbb{E}\left[&lt;br/&gt;&lt;br&gt;{\color{red}&lt;br/&gt;&lt;br&gt;\begin{pmatrix}&lt;br/&gt;&lt;br&gt;X_1-\mu_1\\&lt;br/&gt;&lt;br&gt;X_2-\mu_2\\&lt;br/&gt;&lt;br&gt;\vdots\\&lt;br/&gt;&lt;br&gt;X_n-\mu_n&lt;br/&gt;&lt;br&gt;\end{pmatrix}}&lt;br/&gt;&lt;br&gt;{\color{blue}&lt;br/&gt;&lt;br&gt;\begin{pmatrix}&lt;br/&gt;&lt;br&gt;X_1-\mu_1 &amp;amp; X_2-\mu_2 &amp;amp; \cdots &amp;amp; X_n-\mu_n&lt;br/&gt;&lt;br&gt;\end{pmatrix}}&lt;br/&gt;&lt;br&gt;\right]&lt;br/&gt;&lt;br&gt;\]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="460" x="652" y="1352" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="现在仅考虑三维形式&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;令：&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="209" x="519" y="1515" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-55" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;$$a=X_1-\mu_1,\qquad b=X_2-\mu_2,\qquad c=X_3-\mu_3$$&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="24" width="348" x="711" y="1503" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;$$\Sigma$$&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="30" x="708" y="1613" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;=&lt;/font&gt;" vertex="1">
+          <mxGeometry height="10" width="10" x="737" y="1622" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-59" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2303" as="geometry">
+            <Array as="points">
+              <mxPoint x="794.5" y="1627" />
+            </Array>
+            <mxPoint x="814.5" y="1667" as="sourcePoint" />
+            <mxPoint x="814.5" y="1587" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-61" edge="1" parent="1" style="curved=1;curveGeometry=1;endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2303" as="geometry">
+            <Array as="points">
+              <mxPoint x="934.5" y="1629" />
+            </Array>
+            <mxPoint x="914.5" y="1666" as="sourcePoint" />
+            <mxPoint x="914.5" y="1586" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="a&lt;sup&gt;2&lt;/sup&gt;" vertex="1">
+          <mxGeometry height="14" width="24" x="817.5" y="1588" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ab" vertex="1">
+          <mxGeometry height="14" width="24" x="851.5" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ac" vertex="1">
+          <mxGeometry height="10" width="10" x="895.5" y="1592" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ab" vertex="1">
+          <mxGeometry height="10" width="10" x="822.5" y="1622" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="b&lt;sup&gt;2&lt;/sup&gt;" vertex="1">
+          <mxGeometry height="10" width="18" x="855.5" y="1621" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-67" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="bc" vertex="1">
+          <mxGeometry height="10" width="10" x="894.5" y="1623" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-68" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ac" vertex="1">
+          <mxGeometry height="10" width="10" x="822.5" y="1652" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-69" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="bc" vertex="1">
+          <mxGeometry height="10" width="10" x="859.5" y="1652" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="c&lt;sup&gt;2&lt;/sup&gt;" vertex="1">
+          <mxGeometry height="10" width="10" x="896.5" y="1650" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-74" edge="1" parent="1" source="ImesEM1X9r7GuJK0ZUHx-62" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.153;exitY=0.219;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#FF3333;opacity=60;opacityGroup=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="808.5" y="1582" as="sourcePoint" />
+            <mxPoint x="908.5" y="1662" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#FF3333;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Var(X&lt;sub&gt;i&lt;/sub&gt;, X&lt;sub&gt;i&lt;/sub&gt;&lt;/font&gt;&lt;font style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="14" width="98" x="885.5" y="1667" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-81" parent="1" style="shape=corner;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#3399FF;rotation=-90;dx=20;dy=20;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="817.5" y="1607" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-83" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=#3399FF;" value="&lt;font size=&quot;1&quot;&gt;Cov(X&lt;sub&gt;i&lt;/sub&gt;, X&lt;sub&gt;j&lt;/sub&gt;)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="14" width="60" x="904.5" y="1570" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-99" parent="1" style="text;whiteSpace=wrap;html=1;" value="将真实图像和生成图像分别输入预训练的 Inception v3 模型（通常在 ImageNet 上训练，不做微调），&lt;div&gt;取最后一个平均池化层的输出，得到每张图像对应的&amp;nbsp;&lt;b&gt;2048 维特征向量&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="535" x="544" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="gaussian-plot-1" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22360%22%20height%3D%22240%22%20viewBox%3D%220%200%20360%20240%22%3E%3Ctitle%3E%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83%201%EF%BC%88%CE%BC%20%3D%200%EF%BC%8C%CF%83%20%3D%200.65%EF%BC%89%3C%2Ftitle%3E%3Ctext%20x%3D%22180%22%20y%3D%2223%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Microsoft%20YaHei%27%2C%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23222222%22%3E%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83%201%EF%BC%88%CE%BC%20%3D%200%EF%BC%8C%CF%83%20%3D%200.65%EF%BC%89%3C%2Ftext%3E%3Cline%20x1%3D%2250.00%22%20y1%3D%22198.0%22%20x2%3D%2250.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2250.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E-4%3C%2Ftext%3E%3Cline%20x1%3D%2287.00%22%20y1%3D%22198.0%22%20x2%3D%2287.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22124.00%22%20y1%3D%22198.0%22%20x2%3D%22124.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22124.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E-2%3C%2Ftext%3E%3Cline%20x1%3D%22161.00%22%20y1%3D%22198.0%22%20x2%3D%22161.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22198.00%22%20y1%3D%22198.0%22%20x2%3D%22198.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22198.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0%3C%2Ftext%3E%3Cline%20x1%3D%22235.00%22%20y1%3D%22198.0%22%20x2%3D%22235.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22272.00%22%20y1%3D%22198.0%22%20x2%3D%22272.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22272.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E2%3C%2Ftext%3E%3Cline%20x1%3D%22309.00%22%20y1%3D%22198.0%22%20x2%3D%22309.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22346.00%22%20y1%3D%22198.0%22%20x2%3D%22346.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22346.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E4%3C%2Ftext%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%22154.29%22%20x2%3D%2250.0%22%20y2%3D%22154.29%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2242.0%22%20y%3D%22157.79%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0.2%3C%2Ftext%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%22110.57%22%20x2%3D%2250.0%22%20y2%3D%22110.57%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2242.0%22%20y%3D%22114.07%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0.4%3C%2Ftext%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%2266.86%22%20x2%3D%2250.0%22%20y2%3D%2266.86%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2242.0%22%20y%3D%2270.36%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0.6%3C%2Ftext%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%22198.0%22%20x2%3D%22346.0%22%20y2%3D%22198.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221.5%22%2F%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%22198.0%22%20x2%3D%2250.0%22%20y2%3D%2245.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M346.0%2C194.0%20L353.0%2C198.0%20L346.0%2C202.0%20Z%22%20fill%3D%22%23333333%22%2F%3E%3Cpath%20d%3D%22M46.0%2C45.0%20L50.0%2C38.0%20L54.0%2C45.0%20Z%22%20fill%3D%22%23333333%22%2F%3E%3Ctext%20x%3D%22348.0%22%20y%3D%22188.0%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23333333%22%3Ex%3C%2Ftext%3E%3Ctext%20x%3D%2258.0%22%20y%3D%2251.0%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23333333%22%3Ep%28x%29%3C%2Ftext%3E%3Cpath%20d%3D%22M50.00%2C198.00%20L50.00%2C198.00%20L51.23%2C198.00%20L52.47%2C198.00%20L53.70%2C198.00%20L54.93%2C198.00%20L56.17%2C198.00%20L57.40%2C198.00%20L58.63%2C198.00%20L59.87%2C198.00%20L61.10%2C198.00%20L62.33%2C198.00%20L63.57%2C198.00%20L64.80%2C198.00%20L66.03%2C198.00%20L67.27%2C198.00%20L68.50%2C198.00%20L69.73%2C198.00%20L70.97%2C198.00%20L72.20%2C198.00%20L73.43%2C198.00%20L74.67%2C198.00%20L75.90%2C198.00%20L77.13%2C198.00%20L78.37%2C198.00%20L79.60%2C198.00%20L80.83%2C198.00%20L82.07%2C198.00%20L83.30%2C198.00%20L84.53%2C198.00%20L85.77%2C198.00%20L87.00%2C198.00%20L88.23%2C198.00%20L89.47%2C197.99%20L90.70%2C197.99%20L91.93%2C197.99%20L93.17%2C197.99%20L94.40%2C197.99%20L95.63%2C197.98%20L96.87%2C197.98%20L98.10%2C197.98%20L99.33%2C197.97%20L100.57%2C197.96%20L101.80%2C197.95%20L103.03%2C197.94%20L104.27%2C197.93%20L105.50%2C197.92%20L106.73%2C197.90%20L107.97%2C197.88%20L109.20%2C197.85%20L110.43%2C197.82%20L111.67%2C197.79%20L112.90%2C197.74%20L114.13%2C197.69%20L115.37%2C197.63%20L116.60%2C197.56%20L117.83%2C197.48%20L119.07%2C197.39%20L120.30%2C197.27%20L121.53%2C197.14%20L122.77%2C196.99%20L124.00%2C196.82%20L125.23%2C196.62%20L126.47%2C196.39%20L127.70%2C196.13%20L128.93%2C195.83%20L130.17%2C195.49%20L131.40%2C195.10%20L132.63%2C194.66%20L133.87%2C194.17%20L135.10%2C193.61%20L136.33%2C192.99%20L137.57%2C192.29%20L138.80%2C191.52%20L140.03%2C190.65%20L141.27%2C189.70%20L142.50%2C188.64%20L143.73%2C187.48%20L144.97%2C186.21%20L146.20%2C184.81%20L147.43%2C183.29%20L148.67%2C181.64%20L149.90%2C179.84%20L151.13%2C177.91%20L152.37%2C175.83%20L153.60%2C173.59%20L154.83%2C171.21%20L156.07%2C168.66%20L157.30%2C165.96%20L158.53%2C163.10%20L159.77%2C160.09%20L161.00%2C156.92%20L162.23%2C153.61%20L163.47%2C150.15%20L164.70%2C146.56%20L165.93%2C142.85%20L167.17%2C139.02%20L168.40%2C135.10%20L169.63%2C131.09%20L170.87%2C127.01%20L172.10%2C122.88%20L173.33%2C118.72%20L174.57%2C114.55%20L175.80%2C110.39%20L177.03%2C106.26%20L178.27%2C102.19%20L179.50%2C98.21%20L180.73%2C94.33%20L181.97%2C90.58%20L183.20%2C86.99%20L184.43%2C83.58%20L185.67%2C80.38%20L186.90%2C77.40%20L188.13%2C74.68%20L189.37%2C72.22%20L190.60%2C70.05%20L191.83%2C68.19%20L193.07%2C66.64%20L194.30%2C65.43%20L195.53%2C64.55%20L196.77%2C64.03%20L198.00%2C63.85%20L199.23%2C64.03%20L200.47%2C64.55%20L201.70%2C65.43%20L202.93%2C66.64%20L204.17%2C68.19%20L205.40%2C70.05%20L206.63%2C72.22%20L207.87%2C74.68%20L209.10%2C77.40%20L210.33%2C80.38%20L211.57%2C83.58%20L212.80%2C86.99%20L214.03%2C90.58%20L215.27%2C94.33%20L216.50%2C98.21%20L217.73%2C102.19%20L218.97%2C106.26%20L220.20%2C110.39%20L221.43%2C114.55%20L222.67%2C118.72%20L223.90%2C122.88%20L225.13%2C127.01%20L226.37%2C131.09%20L227.60%2C135.10%20L228.83%2C139.02%20L230.07%2C142.85%20L231.30%2C146.56%20L232.53%2C150.15%20L233.77%2C153.61%20L235.00%2C156.92%20L236.23%2C160.09%20L237.47%2C163.10%20L238.70%2C165.96%20L239.93%2C168.66%20L241.17%2C171.21%20L242.40%2C173.59%20L243.63%2C175.83%20L244.87%2C177.91%20L246.10%2C179.84%20L247.33%2C181.64%20L248.57%2C183.29%20L249.80%2C184.81%20L251.03%2C186.21%20L252.27%2C187.48%20L253.50%2C188.64%20L254.73%2C189.70%20L255.97%2C190.65%20L257.20%2C191.52%20L258.43%2C192.29%20L259.67%2C192.99%20L260.90%2C193.61%20L262.13%2C194.17%20L263.37%2C194.66%20L264.60%2C195.10%20L265.83%2C195.49%20L267.07%2C195.83%20L268.30%2C196.13%20L269.53%2C196.39%20L270.77%2C196.62%20L272.00%2C196.82%20L273.23%2C196.99%20L274.47%2C197.14%20L275.70%2C197.27%20L276.93%2C197.39%20L278.17%2C197.48%20L279.40%2C197.56%20L280.63%2C197.63%20L281.87%2C197.69%20L283.10%2C197.74%20L284.33%2C197.79%20L285.57%2C197.82%20L286.80%2C197.85%20L288.03%2C197.88%20L289.27%2C197.90%20L290.50%2C197.92%20L291.73%2C197.93%20L292.97%2C197.94%20L294.20%2C197.95%20L295.43%2C197.96%20L296.67%2C197.97%20L297.90%2C197.98%20L299.13%2C197.98%20L300.37%2C197.98%20L301.60%2C197.99%20L302.83%2C197.99%20L304.07%2C197.99%20L305.30%2C197.99%20L306.53%2C197.99%20L307.77%2C198.00%20L309.00%2C198.00%20L310.23%2C198.00%20L311.47%2C198.00%20L312.70%2C198.00%20L313.93%2C198.00%20L315.17%2C198.00%20L316.40%2C198.00%20L317.63%2C198.00%20L318.87%2C198.00%20L320.10%2C198.00%20L321.33%2C198.00%20L322.57%2C198.00%20L323.80%2C198.00%20L325.03%2C198.00%20L326.27%2C198.00%20L327.50%2C198.00%20L328.73%2C198.00%20L329.97%2C198.00%20L331.20%2C198.00%20L332.43%2C198.00%20L333.67%2C198.00%20L334.90%2C198.00%20L336.13%2C198.00%20L337.37%2C198.00%20L338.60%2C198.00%20L339.83%2C198.00%20L341.07%2C198.00%20L342.30%2C198.00%20L343.53%2C198.00%20L344.77%2C198.00%20L346.00%2C198.00%20L346.00%2C198.00%20Z%22%20fill%3D%22%231E88E5%22%20fill-opacity%3D%220.10%22%2F%3E%3Cpath%20d%3D%22M50.00%2C198.00%20L51.23%2C198.00%20L52.47%2C198.00%20L53.70%2C198.00%20L54.93%2C198.00%20L56.17%2C198.00%20L57.40%2C198.00%20L58.63%2C198.00%20L59.87%2C198.00%20L61.10%2C198.00%20L62.33%2C198.00%20L63.57%2C198.00%20L64.80%2C198.00%20L66.03%2C198.00%20L67.27%2C198.00%20L68.50%2C198.00%20L69.73%2C198.00%20L70.97%2C198.00%20L72.20%2C198.00%20L73.43%2C198.00%20L74.67%2C198.00%20L75.90%2C198.00%20L77.13%2C198.00%20L78.37%2C198.00%20L79.60%2C198.00%20L80.83%2C198.00%20L82.07%2C198.00%20L83.30%2C198.00%20L84.53%2C198.00%20L85.77%2C198.00%20L87.00%2C198.00%20L88.23%2C198.00%20L89.47%2C197.99%20L90.70%2C197.99%20L91.93%2C197.99%20L93.17%2C197.99%20L94.40%2C197.99%20L95.63%2C197.98%20L96.87%2C197.98%20L98.10%2C197.98%20L99.33%2C197.97%20L100.57%2C197.96%20L101.80%2C197.95%20L103.03%2C197.94%20L104.27%2C197.93%20L105.50%2C197.92%20L106.73%2C197.90%20L107.97%2C197.88%20L109.20%2C197.85%20L110.43%2C197.82%20L111.67%2C197.79%20L112.90%2C197.74%20L114.13%2C197.69%20L115.37%2C197.63%20L116.60%2C197.56%20L117.83%2C197.48%20L119.07%2C197.39%20L120.30%2C197.27%20L121.53%2C197.14%20L122.77%2C196.99%20L124.00%2C196.82%20L125.23%2C196.62%20L126.47%2C196.39%20L127.70%2C196.13%20L128.93%2C195.83%20L130.17%2C195.49%20L131.40%2C195.10%20L132.63%2C194.66%20L133.87%2C194.17%20L135.10%2C193.61%20L136.33%2C192.99%20L137.57%2C192.29%20L138.80%2C191.52%20L140.03%2C190.65%20L141.27%2C189.70%20L142.50%2C188.64%20L143.73%2C187.48%20L144.97%2C186.21%20L146.20%2C184.81%20L147.43%2C183.29%20L148.67%2C181.64%20L149.90%2C179.84%20L151.13%2C177.91%20L152.37%2C175.83%20L153.60%2C173.59%20L154.83%2C171.21%20L156.07%2C168.66%20L157.30%2C165.96%20L158.53%2C163.10%20L159.77%2C160.09%20L161.00%2C156.92%20L162.23%2C153.61%20L163.47%2C150.15%20L164.70%2C146.56%20L165.93%2C142.85%20L167.17%2C139.02%20L168.40%2C135.10%20L169.63%2C131.09%20L170.87%2C127.01%20L172.10%2C122.88%20L173.33%2C118.72%20L174.57%2C114.55%20L175.80%2C110.39%20L177.03%2C106.26%20L178.27%2C102.19%20L179.50%2C98.21%20L180.73%2C94.33%20L181.97%2C90.58%20L183.20%2C86.99%20L184.43%2C83.58%20L185.67%2C80.38%20L186.90%2C77.40%20L188.13%2C74.68%20L189.37%2C72.22%20L190.60%2C70.05%20L191.83%2C68.19%20L193.07%2C66.64%20L194.30%2C65.43%20L195.53%2C64.55%20L196.77%2C64.03%20L198.00%2C63.85%20L199.23%2C64.03%20L200.47%2C64.55%20L201.70%2C65.43%20L202.93%2C66.64%20L204.17%2C68.19%20L205.40%2C70.05%20L206.63%2C72.22%20L207.87%2C74.68%20L209.10%2C77.40%20L210.33%2C80.38%20L211.57%2C83.58%20L212.80%2C86.99%20L214.03%2C90.58%20L215.27%2C94.33%20L216.50%2C98.21%20L217.73%2C102.19%20L218.97%2C106.26%20L220.20%2C110.39%20L221.43%2C114.55%20L222.67%2C118.72%20L223.90%2C122.88%20L225.13%2C127.01%20L226.37%2C131.09%20L227.60%2C135.10%20L228.83%2C139.02%20L230.07%2C142.85%20L231.30%2C146.56%20L232.53%2C150.15%20L233.77%2C153.61%20L235.00%2C156.92%20L236.23%2C160.09%20L237.47%2C163.10%20L238.70%2C165.96%20L239.93%2C168.66%20L241.17%2C171.21%20L242.40%2C173.59%20L243.63%2C175.83%20L244.87%2C177.91%20L246.10%2C179.84%20L247.33%2C181.64%20L248.57%2C183.29%20L249.80%2C184.81%20L251.03%2C186.21%20L252.27%2C187.48%20L253.50%2C188.64%20L254.73%2C189.70%20L255.97%2C190.65%20L257.20%2C191.52%20L258.43%2C192.29%20L259.67%2C192.99%20L260.90%2C193.61%20L262.13%2C194.17%20L263.37%2C194.66%20L264.60%2C195.10%20L265.83%2C195.49%20L267.07%2C195.83%20L268.30%2C196.13%20L269.53%2C196.39%20L270.77%2C196.62%20L272.00%2C196.82%20L273.23%2C196.99%20L274.47%2C197.14%20L275.70%2C197.27%20L276.93%2C197.39%20L278.17%2C197.48%20L279.40%2C197.56%20L280.63%2C197.63%20L281.87%2C197.69%20L283.10%2C197.74%20L284.33%2C197.79%20L285.57%2C197.82%20L286.80%2C197.85%20L288.03%2C197.88%20L289.27%2C197.90%20L290.50%2C197.92%20L291.73%2C197.93%20L292.97%2C197.94%20L294.20%2C197.95%20L295.43%2C197.96%20L296.67%2C197.97%20L297.90%2C197.98%20L299.13%2C197.98%20L300.37%2C197.98%20L301.60%2C197.99%20L302.83%2C197.99%20L304.07%2C197.99%20L305.30%2C197.99%20L306.53%2C197.99%20L307.77%2C198.00%20L309.00%2C198.00%20L310.23%2C198.00%20L311.47%2C198.00%20L312.70%2C198.00%20L313.93%2C198.00%20L315.17%2C198.00%20L316.40%2C198.00%20L317.63%2C198.00%20L318.87%2C198.00%20L320.10%2C198.00%20L321.33%2C198.00%20L322.57%2C198.00%20L323.80%2C198.00%20L325.03%2C198.00%20L326.27%2C198.00%20L327.50%2C198.00%20L328.73%2C198.00%20L329.97%2C198.00%20L331.20%2C198.00%20L332.43%2C198.00%20L333.67%2C198.00%20L334.90%2C198.00%20L336.13%2C198.00%20L337.37%2C198.00%20L338.60%2C198.00%20L339.83%2C198.00%20L341.07%2C198.00%20L342.30%2C198.00%20L343.53%2C198.00%20L344.77%2C198.00%20L346.00%2C198.00%22%20fill%3D%22none%22%20stroke%3D%22%231E88E5%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%22198.00%22%20y1%3D%22198.0%22%20x2%3D%22198.00%22%20y2%3D%2263.85%22%20stroke%3D%22%231E88E5%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%224%203%22%20opacity%3D%220.65%22%2F%3E%3Ctext%20x%3D%22202.00%22%20y%3D%2261.0%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-style%3D%22italic%22%20fill%3D%22%231E88E5%22%3E%26%23956%3B%3C%2Ftext%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="240" width="360" x="544" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="gaussian-plot-2" parent="1" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22360%22%20height%3D%22240%22%20viewBox%3D%220%200%20360%20240%22%3E%3Ctitle%3E%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83%202%EF%BC%88%CE%BC%20%3D%200.8%EF%BC%8C%CF%83%20%3D%201.2%EF%BC%89%3C%2Ftitle%3E%3Ctext%20x%3D%22180%22%20y%3D%2223%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Microsoft%20YaHei%27%2C%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2213%22%20fill%3D%22%23222222%22%3E%E9%AB%98%E6%96%AF%E5%88%86%E5%B8%83%202%EF%BC%88%CE%BC%20%3D%200.8%EF%BC%8C%CF%83%20%3D%201.2%EF%BC%89%3C%2Ftext%3E%3Cline%20x1%3D%2250.00%22%20y1%3D%22198.0%22%20x2%3D%2250.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2250.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E-4%3C%2Ftext%3E%3Cline%20x1%3D%2287.00%22%20y1%3D%22198.0%22%20x2%3D%2287.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22124.00%22%20y1%3D%22198.0%22%20x2%3D%22124.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22124.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E-2%3C%2Ftext%3E%3Cline%20x1%3D%22161.00%22%20y1%3D%22198.0%22%20x2%3D%22161.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22198.00%22%20y1%3D%22198.0%22%20x2%3D%22198.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22198.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0%3C%2Ftext%3E%3Cline%20x1%3D%22235.00%22%20y1%3D%22198.0%22%20x2%3D%22235.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22272.00%22%20y1%3D%22198.0%22%20x2%3D%22272.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22272.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E2%3C%2Ftext%3E%3Cline%20x1%3D%22309.00%22%20y1%3D%22198.0%22%20x2%3D%22309.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Cline%20x1%3D%22346.00%22%20y1%3D%22198.0%22%20x2%3D%22346.00%22%20y2%3D%22202.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%22346.00%22%20y%3D%22215.0%22%20text-anchor%3D%22middle%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E4%3C%2Ftext%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%22154.29%22%20x2%3D%2250.0%22%20y2%3D%22154.29%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2242.0%22%20y%3D%22157.79%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0.2%3C%2Ftext%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%22110.57%22%20x2%3D%2250.0%22%20y2%3D%22110.57%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2242.0%22%20y%3D%22114.07%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0.4%3C%2Ftext%3E%3Cline%20x1%3D%2246.0%22%20y1%3D%2266.86%22%20x2%3D%2250.0%22%20y2%3D%2266.86%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221%22%2F%3E%3Ctext%20x%3D%2242.0%22%20y%3D%2270.36%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2210%22%20fill%3D%22%23333333%22%3E0.6%3C%2Ftext%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%22198.0%22%20x2%3D%22346.0%22%20y2%3D%22198.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221.5%22%2F%3E%3Cline%20x1%3D%2250.0%22%20y1%3D%22198.0%22%20x2%3D%2250.0%22%20y2%3D%2245.0%22%20stroke%3D%22%23333333%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M346.0%2C194.0%20L353.0%2C198.0%20L346.0%2C202.0%20Z%22%20fill%3D%22%23333333%22%2F%3E%3Cpath%20d%3D%22M46.0%2C45.0%20L50.0%2C38.0%20L54.0%2C45.0%20Z%22%20fill%3D%22%23333333%22%2F%3E%3Ctext%20x%3D%22348.0%22%20y%3D%22188.0%22%20text-anchor%3D%22end%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2212%22%20font-style%3D%22italic%22%20fill%3D%22%23333333%22%3Ex%3C%2Ftext%3E%3Ctext%20x%3D%2258.0%22%20y%3D%2251.0%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2212%22%20fill%3D%22%23333333%22%3Ep%28x%29%3C%2Ftext%3E%3Cpath%20d%3D%22M50.00%2C198.00%20L50.00%2C197.98%20L51.23%2C197.97%20L52.47%2C197.97%20L53.70%2C197.97%20L54.93%2C197.96%20L56.17%2C197.96%20L57.40%2C197.95%20L58.63%2C197.95%20L59.87%2C197.94%20L61.10%2C197.94%20L62.33%2C197.93%20L63.57%2C197.92%20L64.80%2C197.91%20L66.03%2C197.90%20L67.27%2C197.89%20L68.50%2C197.88%20L69.73%2C197.87%20L70.97%2C197.86%20L72.20%2C197.84%20L73.43%2C197.82%20L74.67%2C197.81%20L75.90%2C197.79%20L77.13%2C197.77%20L78.37%2C197.74%20L79.60%2C197.72%20L80.83%2C197.69%20L82.07%2C197.66%20L83.30%2C197.63%20L84.53%2C197.60%20L85.77%2C197.56%20L87.00%2C197.52%20L88.23%2C197.47%20L89.47%2C197.43%20L90.70%2C197.37%20L91.93%2C197.32%20L93.17%2C197.26%20L94.40%2C197.19%20L95.63%2C197.12%20L96.87%2C197.05%20L98.10%2C196.97%20L99.33%2C196.88%20L100.57%2C196.79%20L101.80%2C196.69%20L103.03%2C196.58%20L104.27%2C196.47%20L105.50%2C196.34%20L106.73%2C196.21%20L107.97%2C196.07%20L109.20%2C195.92%20L110.43%2C195.77%20L111.67%2C195.60%20L112.90%2C195.42%20L114.13%2C195.23%20L115.37%2C195.02%20L116.60%2C194.81%20L117.83%2C194.58%20L119.07%2C194.34%20L120.30%2C194.08%20L121.53%2C193.81%20L122.77%2C193.53%20L124.00%2C193.22%20L125.23%2C192.91%20L126.47%2C192.57%20L127.70%2C192.22%20L128.93%2C191.85%20L130.17%2C191.46%20L131.40%2C191.05%20L132.63%2C190.62%20L133.87%2C190.17%20L135.10%2C189.70%20L136.33%2C189.21%20L137.57%2C188.70%20L138.80%2C188.17%20L140.03%2C187.61%20L141.27%2C187.03%20L142.50%2C186.42%20L143.73%2C185.79%20L144.97%2C185.14%20L146.20%2C184.46%20L147.43%2C183.76%20L148.67%2C183.04%20L149.90%2C182.29%20L151.13%2C181.51%20L152.37%2C180.71%20L153.60%2C179.88%20L154.83%2C179.03%20L156.07%2C178.15%20L157.30%2C177.25%20L158.53%2C176.33%20L159.77%2C175.38%20L161.00%2C174.41%20L162.23%2C173.42%20L163.47%2C172.40%20L164.70%2C171.36%20L165.93%2C170.30%20L167.17%2C169.22%20L168.40%2C168.13%20L169.63%2C167.01%20L170.87%2C165.88%20L172.10%2C164.73%20L173.33%2C163.57%20L174.57%2C162.39%20L175.80%2C161.21%20L177.03%2C160.01%20L178.27%2C158.80%20L179.50%2C157.59%20L180.73%2C156.37%20L181.97%2C155.15%20L183.20%2C153.93%20L184.43%2C152.70%20L185.67%2C151.48%20L186.90%2C150.26%20L188.13%2C149.05%20L189.37%2C147.85%20L190.60%2C146.65%20L191.83%2C145.47%20L193.07%2C144.30%20L194.30%2C143.15%20L195.53%2C142.02%20L196.77%2C140.90%20L198.00%2C139.81%20L199.23%2C138.75%20L200.47%2C137.71%20L201.70%2C136.70%20L202.93%2C135.73%20L204.17%2C134.78%20L205.40%2C133.87%20L206.63%2C133.00%20L207.87%2C132.17%20L209.10%2C131.38%20L210.33%2C130.63%20L211.57%2C129.92%20L212.80%2C129.26%20L214.03%2C128.65%20L215.27%2C128.09%20L216.50%2C127.57%20L217.73%2C127.11%20L218.97%2C126.70%20L220.20%2C126.34%20L221.43%2C126.03%20L222.67%2C125.78%20L223.90%2C125.59%20L225.13%2C125.45%20L226.37%2C125.36%20L227.60%2C125.34%20L228.83%2C125.36%20L230.07%2C125.45%20L231.30%2C125.59%20L232.53%2C125.78%20L233.77%2C126.03%20L235.00%2C126.34%20L236.23%2C126.70%20L237.47%2C127.11%20L238.70%2C127.57%20L239.93%2C128.09%20L241.17%2C128.65%20L242.40%2C129.26%20L243.63%2C129.92%20L244.87%2C130.63%20L246.10%2C131.38%20L247.33%2C132.17%20L248.57%2C133.00%20L249.80%2C133.87%20L251.03%2C134.78%20L252.27%2C135.73%20L253.50%2C136.70%20L254.73%2C137.71%20L255.97%2C138.75%20L257.20%2C139.81%20L258.43%2C140.90%20L259.67%2C142.02%20L260.90%2C143.15%20L262.13%2C144.30%20L263.37%2C145.47%20L264.60%2C146.65%20L265.83%2C147.85%20L267.07%2C149.05%20L268.30%2C150.26%20L269.53%2C151.48%20L270.77%2C152.70%20L272.00%2C153.93%20L273.23%2C155.15%20L274.47%2C156.37%20L275.70%2C157.59%20L276.93%2C158.80%20L278.17%2C160.01%20L279.40%2C161.21%20L280.63%2C162.39%20L281.87%2C163.57%20L283.10%2C164.73%20L284.33%2C165.88%20L285.57%2C167.01%20L286.80%2C168.13%20L288.03%2C169.22%20L289.27%2C170.30%20L290.50%2C171.36%20L291.73%2C172.40%20L292.97%2C173.42%20L294.20%2C174.41%20L295.43%2C175.38%20L296.67%2C176.33%20L297.90%2C177.25%20L299.13%2C178.15%20L300.37%2C179.03%20L301.60%2C179.88%20L302.83%2C180.71%20L304.07%2C181.51%20L305.30%2C182.29%20L306.53%2C183.04%20L307.77%2C183.76%20L309.00%2C184.46%20L310.23%2C185.14%20L311.47%2C185.79%20L312.70%2C186.42%20L313.93%2C187.03%20L315.17%2C187.61%20L316.40%2C188.17%20L317.63%2C188.70%20L318.87%2C189.21%20L320.10%2C189.70%20L321.33%2C190.17%20L322.57%2C190.62%20L323.80%2C191.05%20L325.03%2C191.46%20L326.27%2C191.85%20L327.50%2C192.22%20L328.73%2C192.57%20L329.97%2C192.91%20L331.20%2C193.22%20L332.43%2C193.53%20L333.67%2C193.81%20L334.90%2C194.08%20L336.13%2C194.34%20L337.37%2C194.58%20L338.60%2C194.81%20L339.83%2C195.02%20L341.07%2C195.23%20L342.30%2C195.42%20L343.53%2C195.60%20L344.77%2C195.77%20L346.00%2C195.92%20L346.00%2C198.00%20Z%22%20fill%3D%22%23E53935%22%20fill-opacity%3D%220.10%22%2F%3E%3Cpath%20d%3D%22M50.00%2C197.98%20L51.23%2C197.97%20L52.47%2C197.97%20L53.70%2C197.97%20L54.93%2C197.96%20L56.17%2C197.96%20L57.40%2C197.95%20L58.63%2C197.95%20L59.87%2C197.94%20L61.10%2C197.94%20L62.33%2C197.93%20L63.57%2C197.92%20L64.80%2C197.91%20L66.03%2C197.90%20L67.27%2C197.89%20L68.50%2C197.88%20L69.73%2C197.87%20L70.97%2C197.86%20L72.20%2C197.84%20L73.43%2C197.82%20L74.67%2C197.81%20L75.90%2C197.79%20L77.13%2C197.77%20L78.37%2C197.74%20L79.60%2C197.72%20L80.83%2C197.69%20L82.07%2C197.66%20L83.30%2C197.63%20L84.53%2C197.60%20L85.77%2C197.56%20L87.00%2C197.52%20L88.23%2C197.47%20L89.47%2C197.43%20L90.70%2C197.37%20L91.93%2C197.32%20L93.17%2C197.26%20L94.40%2C197.19%20L95.63%2C197.12%20L96.87%2C197.05%20L98.10%2C196.97%20L99.33%2C196.88%20L100.57%2C196.79%20L101.80%2C196.69%20L103.03%2C196.58%20L104.27%2C196.47%20L105.50%2C196.34%20L106.73%2C196.21%20L107.97%2C196.07%20L109.20%2C195.92%20L110.43%2C195.77%20L111.67%2C195.60%20L112.90%2C195.42%20L114.13%2C195.23%20L115.37%2C195.02%20L116.60%2C194.81%20L117.83%2C194.58%20L119.07%2C194.34%20L120.30%2C194.08%20L121.53%2C193.81%20L122.77%2C193.53%20L124.00%2C193.22%20L125.23%2C192.91%20L126.47%2C192.57%20L127.70%2C192.22%20L128.93%2C191.85%20L130.17%2C191.46%20L131.40%2C191.05%20L132.63%2C190.62%20L133.87%2C190.17%20L135.10%2C189.70%20L136.33%2C189.21%20L137.57%2C188.70%20L138.80%2C188.17%20L140.03%2C187.61%20L141.27%2C187.03%20L142.50%2C186.42%20L143.73%2C185.79%20L144.97%2C185.14%20L146.20%2C184.46%20L147.43%2C183.76%20L148.67%2C183.04%20L149.90%2C182.29%20L151.13%2C181.51%20L152.37%2C180.71%20L153.60%2C179.88%20L154.83%2C179.03%20L156.07%2C178.15%20L157.30%2C177.25%20L158.53%2C176.33%20L159.77%2C175.38%20L161.00%2C174.41%20L162.23%2C173.42%20L163.47%2C172.40%20L164.70%2C171.36%20L165.93%2C170.30%20L167.17%2C169.22%20L168.40%2C168.13%20L169.63%2C167.01%20L170.87%2C165.88%20L172.10%2C164.73%20L173.33%2C163.57%20L174.57%2C162.39%20L175.80%2C161.21%20L177.03%2C160.01%20L178.27%2C158.80%20L179.50%2C157.59%20L180.73%2C156.37%20L181.97%2C155.15%20L183.20%2C153.93%20L184.43%2C152.70%20L185.67%2C151.48%20L186.90%2C150.26%20L188.13%2C149.05%20L189.37%2C147.85%20L190.60%2C146.65%20L191.83%2C145.47%20L193.07%2C144.30%20L194.30%2C143.15%20L195.53%2C142.02%20L196.77%2C140.90%20L198.00%2C139.81%20L199.23%2C138.75%20L200.47%2C137.71%20L201.70%2C136.70%20L202.93%2C135.73%20L204.17%2C134.78%20L205.40%2C133.87%20L206.63%2C133.00%20L207.87%2C132.17%20L209.10%2C131.38%20L210.33%2C130.63%20L211.57%2C129.92%20L212.80%2C129.26%20L214.03%2C128.65%20L215.27%2C128.09%20L216.50%2C127.57%20L217.73%2C127.11%20L218.97%2C126.70%20L220.20%2C126.34%20L221.43%2C126.03%20L222.67%2C125.78%20L223.90%2C125.59%20L225.13%2C125.45%20L226.37%2C125.36%20L227.60%2C125.34%20L228.83%2C125.36%20L230.07%2C125.45%20L231.30%2C125.59%20L232.53%2C125.78%20L233.77%2C126.03%20L235.00%2C126.34%20L236.23%2C126.70%20L237.47%2C127.11%20L238.70%2C127.57%20L239.93%2C128.09%20L241.17%2C128.65%20L242.40%2C129.26%20L243.63%2C129.92%20L244.87%2C130.63%20L246.10%2C131.38%20L247.33%2C132.17%20L248.57%2C133.00%20L249.80%2C133.87%20L251.03%2C134.78%20L252.27%2C135.73%20L253.50%2C136.70%20L254.73%2C137.71%20L255.97%2C138.75%20L257.20%2C139.81%20L258.43%2C140.90%20L259.67%2C142.02%20L260.90%2C143.15%20L262.13%2C144.30%20L263.37%2C145.47%20L264.60%2C146.65%20L265.83%2C147.85%20L267.07%2C149.05%20L268.30%2C150.26%20L269.53%2C151.48%20L270.77%2C152.70%20L272.00%2C153.93%20L273.23%2C155.15%20L274.47%2C156.37%20L275.70%2C157.59%20L276.93%2C158.80%20L278.17%2C160.01%20L279.40%2C161.21%20L280.63%2C162.39%20L281.87%2C163.57%20L283.10%2C164.73%20L284.33%2C165.88%20L285.57%2C167.01%20L286.80%2C168.13%20L288.03%2C169.22%20L289.27%2C170.30%20L290.50%2C171.36%20L291.73%2C172.40%20L292.97%2C173.42%20L294.20%2C174.41%20L295.43%2C175.38%20L296.67%2C176.33%20L297.90%2C177.25%20L299.13%2C178.15%20L300.37%2C179.03%20L301.60%2C179.88%20L302.83%2C180.71%20L304.07%2C181.51%20L305.30%2C182.29%20L306.53%2C183.04%20L307.77%2C183.76%20L309.00%2C184.46%20L310.23%2C185.14%20L311.47%2C185.79%20L312.70%2C186.42%20L313.93%2C187.03%20L315.17%2C187.61%20L316.40%2C188.17%20L317.63%2C188.70%20L318.87%2C189.21%20L320.10%2C189.70%20L321.33%2C190.17%20L322.57%2C190.62%20L323.80%2C191.05%20L325.03%2C191.46%20L326.27%2C191.85%20L327.50%2C192.22%20L328.73%2C192.57%20L329.97%2C192.91%20L331.20%2C193.22%20L332.43%2C193.53%20L333.67%2C193.81%20L334.90%2C194.08%20L336.13%2C194.34%20L337.37%2C194.58%20L338.60%2C194.81%20L339.83%2C195.02%20L341.07%2C195.23%20L342.30%2C195.42%20L343.53%2C195.60%20L344.77%2C195.77%20L346.00%2C195.92%22%20fill%3D%22none%22%20stroke%3D%22%23E53935%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%22227.60%22%20y1%3D%22198.0%22%20x2%3D%22227.60%22%20y2%3D%22125.34%22%20stroke%3D%22%23E53935%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%224%203%22%20opacity%3D%220.65%22%2F%3E%3Ctext%20x%3D%22231.60%22%20y%3D%2261.0%22%20font-family%3D%22%27Segoe%20UI%27%2CArial%2Csans-serif%22%20font-size%3D%2211%22%20font-style%3D%22italic%22%20fill%3D%22%23E53935%22%3E%26%23956%3B%3C%2Ftext%3E%3C%2Fsvg%3E;" value="" vertex="1">
+          <mxGeometry height="240" width="360" x="911" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-103" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$\operatorname{Tr}(\sigma_r^2+\sigma_g^2-2\sqrt{\sigma_r^2\sigma_g^2})=(\sigma_r-\sigma_g)^2$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="340" x="975" y="1109" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-104" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$W_2^2 =(\mu_1-\mu_2)^2+(\sigma_1-\sigma_2)^2 $$" vertex="1">
+          <mxGeometry height="40" width="240" x="593" y="1057" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-105" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="一维形式：" vertex="1">
+          <mxGeometry height="30" width="70" x="531" y="1069" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-106" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;二阶瓦瑟斯坦距离&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;(&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255); color: rgb(15, 17, 21); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Hiragino Sans GB&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Helvetica, Arial, sans-serif, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Hiragino Sans GB&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, Helvetica, Arial, sans-serif; font-size: 14px;&quot;&gt;2-Wasserstein distance&lt;/span&gt;&lt;b style=&quot;font-size: 14px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;)&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="227" x="531" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-107" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.769;entryY=1.001;entryDx=0;entryDy=0;entryPerimeter=0;" target="ImesEM1X9r7GuJK0ZUHx-104" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="716" y="1097" as="sourcePoint" />
+            <mxPoint x="776" y="1097" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-109" edge="1" parent="1" source="ImesEM1X9r7GuJK0ZUHx-104" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.634;exitY=0.99;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="756" y="1127" as="sourcePoint" />
+            <mxPoint x="745.16" y="1127" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span class=&quot;katex-display&quot;&gt;$$(\sigma_1-\sigma_2)^2&lt;br/&gt;=\sigma_1^2+\sigma_2^2-2\sigma_1\sigma_2$$&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="200" x="711" y="1123" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-111" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$X_1 \sim N(\mu_1,&amp;nbsp; \, \sigma^2_1)$$" vertex="1">
+          <mxGeometry height="30" width="130" x="835" y="1049" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="$$X_2 \sim N(\mu_2,&amp;nbsp; \, \sigma^2_2)$$" vertex="1">
+          <mxGeometry height="30" width="130" x="835" y="1079" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-113" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;size=0.5;" value="" vertex="1">
+          <mxGeometry height="40" width="7" x="840" y="1059" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-119" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="看 2×2 子块 (a,b)：" vertex="1">
+          <mxGeometry height="30" width="150" x="1030" y="1548" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-120" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;opacity=20;opacityGroup=1;" value="" vertex="1">
+          <mxGeometry height="60" width="60" x="815.5" y="1573" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-121" edge="1" parent="1" source="ImesEM1X9r7GuJK0ZUHx-120" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0;exitDx=0;exitDy=0;opacity=20;opacityGroup=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="ImesEM1X9r7GuJK0ZUHx-119" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0193" as="geometry">
+            <Array as="points">
+              <mxPoint x="930" y="1540" />
+            </Array>
+            <mxPoint x="874.5" y="1610" as="sourcePoint" />
+            <mxPoint x="744.5" y="1570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-123" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;$$\frac{1}{n}\sum_{i=1}^{n}$$&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="50" x="752" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-128" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\det\begin{pmatrix}\sigma_a^2&amp;\sigma_{ab}\\\sigma_{ab}&amp;\sigma_b^2\end{pmatrix}=\sigma_a^2\sigma_b^2-\sigma_{ab}^2=\sigma_a^2\sigma_b^2(1-\rho^2)$$" vertex="1">
+          <mxGeometry height="72" width="440" x="1180" y="1536" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-129" parent="1" style="text;whiteSpace=wrap;html=1;" value="$$\rho=\frac{\sigma_{ab}}{\sigma_a\sigma_b}$$" vertex="1">
+          <mxGeometry height="48" width="120" x="1275" y="1600" as="geometry" />
+        </mxCell>
+        <mxCell id="ImesEM1X9r7GuJK0ZUHx-130" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="相关系数：" vertex="1">
+          <mxGeometry height="28" width="85" x="1180" y="1610" as="geometry" />
+        </mxCell>
+        <mxCell id="inception-mle-label" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:14px;&quot;&gt;用极大似然估计（MLE）拟合高斯分布：&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="600" x="519" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="inception-mle-gaussians" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$R\sim\mathcal{N}(\mu_r,\Sigma_r),\qquad G\sim\mathcal{N}(\mu_g,\Sigma_g)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="600" x="519" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#f8fafc;strokeColor=#b0bec5;strokeWidth=1.5;shadow=0;" value="" vertex="1">
+          <mxGeometry height="780" width="1920" x="40" y="1780" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-title" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:24px;;color:#0d47a1;&quot;&gt;&lt;b&gt;从一维到高维：W₂² 的高斯推导&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="760" x="75" y="1794" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-assumptions" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;$$\Sigma_1,\Sigma_2\succ0,\quad X\sim\mathcal{N}(\mu_1,\Sigma_1),\quad Y\sim\mathcal{N}(\mu_2,\Sigma_2)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="990" x="930" y="1800" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-card-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#ffffff;strokeColor=#cfd8dc;strokeWidth=1;shadow=0;" value="" vertex="1">
+          <mxGeometry height="220" width="900" x="70" y="1852" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-card-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#ffffff;strokeColor=#cfd8dc;strokeWidth=1;shadow=0;" value="" vertex="1">
+          <mxGeometry height="220" width="900" x="1020" y="1852" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-card-c" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#ffffff;strokeColor=#cfd8dc;strokeWidth=1;shadow=0;" value="" vertex="1">
+          <mxGeometry height="220" width="900" x="70" y="2090" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-card-d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#ffffff;strokeColor=#cfd8dc;strokeWidth=1;shadow=0;" value="" vertex="1">
+          <mxGeometry height="220" width="900" x="1020" y="2090" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-a-head" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:17px;;color:#1565c0;&quot;&gt;&lt;b&gt;① 一维回顾：最优传输是线性的&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="850" x="95" y="1864" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-a-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;$$W_2^2=\|\mu_1-\mu_2\|^2+(\sigma_1-\sigma_2)^2$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="850" x="95" y="1897" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-a-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;$$Y^*=\mu_2+\frac{\sigma_2}{\sigma_1}(X-\mu_1),\qquad \mathbb{E}\|X-Y^*\|^2=W_2^2$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="46" width="850" x="95" y="1938" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-a-note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:13px;;color:#455a64;&quot;&gt;因此最优映射是仿射的：\(A=\sigma_2/\sigma_1\)，且 \(A\sigma_1 A=\sigma_2\)。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="850" x="95" y="1993" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-b-head" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:17px;;color:#1565c0;&quot;&gt;&lt;b&gt;② 高维提升：设仿射传输 T(x)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="850" x="1045" y="1864" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-b-0" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;$$X\sim\mathcal{N}(\mu_1,\Sigma_1),\qquad Y\sim\mathcal{N}(\mu_2,\Sigma_2)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="26" width="850" x="1045" y="1895" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-b-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$T(x)=\mu_2+A(x-\mu_1),\qquad A\Sigma_1A^\top=\Sigma_2,\qquad A=A^\top\succ0$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="850" x="1045" y="1923" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-b-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$A=\Sigma_1^{-1/2}\left(\Sigma_1^{1/2}\Sigma_2\Sigma_1^{1/2}\right)^{1/2}\Sigma_1^{-1/2}$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="44" width="850" x="1045" y="1965" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-b-note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:13px;;color:#455a64;&quot;&gt;A 是协方差匹配的对称正定解；\(\Sigma_1\succ0\) 时唯一。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="850" x="1045" y="2014" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-c-head" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:17px;;color:#1565c0;&quot;&gt;&lt;b&gt;③ 展开平方距离：用上 AΣ₁A = Σ₂&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="850" x="95" y="2102" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-c-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$\mathbb{E}\|X-T(X)\|^2=\|\mu_1-\mu_2\|^2+\mathbb{E}\|(I-A)(X-\mu_1)\|^2$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="850" x="95" y="2135" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-c-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$=\|\mu_1-\mu_2\|^2+\operatorname{Tr}\!\left((I-A)\Sigma_1(I-A)^\top\right)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="850" x="95" y="2173" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-c-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$=\|\mu_1-\mu_2\|^2+\operatorname{Tr}\Sigma_1+\operatorname{Tr}\Sigma_2-2\operatorname{Tr}(A\Sigma_1)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="850" x="95" y="2211" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-c-note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:12.5px;;color:#455a64;&quot;&gt;用到 \(\mathbb{E}\|BZ\|^2=\operatorname{Tr}(B\Sigma_1B^\top)\)，再由 \(A^\top=A\) 与 \(A\Sigma_1A=\Sigma_2\) 化简。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="36" width="850" x="95" y="2258" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-d-head" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:17px;;color:#1565c0;&quot;&gt;&lt;b&gt;④ 代回 A：得到 Bures 项&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="850" x="1045" y="2102" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-d-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$M=\left(\Sigma_1^{1/2}\Sigma_2\Sigma_1^{1/2}\right)^{1/2},\qquad \operatorname{Tr}(A\Sigma_1)=\operatorname{Tr}(M)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="850" x="1045" y="2135" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-d-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;$$W_2^2=\|\mu_1-\mu_2\|^2+\operatorname{Tr}\Sigma_1+\operatorname{Tr}\Sigma_2-2\operatorname{Tr}M$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="32" width="850" x="1045" y="2174" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-d-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14.5px;&quot;&gt;$$=\|\mu_1-\mu_2\|^2+\operatorname{Tr}\!\left(\Sigma_1+\Sigma_2-2\left(\Sigma_1^{1/2}\Sigma_2\Sigma_1^{1/2}\right)^{1/2}\right)$$&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="850" x="1045" y="2211" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-d-note" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:13px;;color:#455a64;&quot;&gt;FID 的协方差项正是最后一项：\(\operatorname{Tr}(\Sigma_1+\Sigma_2-2M)\)。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="850" x="1045" y="2262" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-note-bg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#fff8e1;strokeColor=#d6b656;strokeWidth=1;shadow=0;" value="" vertex="1">
+          <mxGeometry height="190" width="1850" x="70" y="2332" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-note-head" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size:16px;;color:#8d6e00;&quot;&gt;&lt;b&gt;⑤ 对照 FID、特例与关键检查&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="900" x="95" y="2342" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-note-left" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;verticalAlign=top;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;• 一维：\(M=\sigma_1\sigma_2\)，上式退化为 \((\mu_1-\mu_2)^2+(\sigma_1-\sigma_2)^2\)。&lt;br&gt;• \(\Sigma_1=\Sigma_2=\Sigma\)：\(M=\Sigma\)，协方差项为 0，只剩 \(\|\mu_1-\mu_2\|^2\)。&lt;br&gt;• 若 \(\Sigma_1\Sigma_2=\Sigma_2\Sigma_1\)：\(M=(\Sigma_1\Sigma_2)^{1/2}\)，协方差项 \(=\sum_i(\sqrt{\lambda_i^{(1)}}-\sqrt{\lambda_i^{(2)}})^2\)。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="136" width="835" x="95" y="2376" as="geometry" />
+        </mxCell>
+        <mxCell id="hi-note-right" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;verticalAlign=top;" value="&lt;font style=&quot;font-size:13px;&quot;&gt;• 一般 \(\Sigma_1\Sigma_2\ne\Sigma_2\Sigma_1\) 时，不能把交叉项写成 \((\Sigma_1\Sigma_2)^{1/2}\)；必须用对称 Bures 项。&lt;br&gt;• 它关于 \(\Sigma_r,\Sigma_g\) 对称：\(\operatorname{Tr}(M_{rg})=\operatorname{Tr}(M_{gr})\)。&lt;br&gt;• 以上是高斯假设下的精确 \(W_2^2\)；FID 直接采用此形式比较 Inception 特征分布。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="136" width="910" x="985" y="2376" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

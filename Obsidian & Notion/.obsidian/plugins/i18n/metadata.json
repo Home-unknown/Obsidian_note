@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "sources": {
+    "lD06sF1-K4SoXI0sADMRpQomGCTnQCel": {
+      "id": "lD06sF1-K4SoXI0sADMRpQomGCTnQCel",
+      "plugin": "obsidian-minimal-settings",
+      "title": "Minimal Theme Settings",
+      "type": "plugin",
+      "origin": "cloud",
+      "isActive": false,
+      "checksum": "751b9641ae694f31a2b790930e5114c3890de4a53d89578c13c7898ee08e2375",
+      "cloud": {
+        "owner": "yunrr",
+        "repo": "obsidian-translations",
+        "hash": "5fb02b695fb02b695fb02b695fb02b69"
+      },
+      "updatedAt": 1785690171424,
+      "createdAt": 1785690171424
+    },
+    "eJWU_8kForA3wZ3x4DguX1DG4Ptppjj4": {
+      "id": "eJWU_8kForA3wZ3x4DguX1DG4Ptppjj4",
+      "plugin": "obsidian42-brat",
+      "title": "BRAT",
+      "type": "plugin",
+      "origin": "cloud",
+      "isActive": true,
+      "checksum": "1230fd5f1de55a3af9075ceea551d8f0d9036a564ed068a5ee72e1e697f426b7",
+      "cloud": {
+        "owner": "yunrr",
+        "repo": "obsidian-translations",
+        "hash": "18cc5e0c18cc5e0c18cc5e0c18cc5e0c"
+      },
+      "updatedAt": 1785690907078,
+      "createdAt": 1785690907078
+    },
+    "SZxqbF9Hja4SgrEz2SXJPh6stQ9c_WNU": {
+      "id": "SZxqbF9Hja4SgrEz2SXJPh6stQ9c_WNU",
+      "plugin": "obsidian-style-settings",
+      "title": "Style Settings",
+      "type": "plugin",
+      "origin": "cloud",
+      "isActive": true,
+      "checksum": "6a1a3d2724fdb6ab7a3185e757dea8f85486762c4d0fb02ba0f0ef5bd7ff4c2d",
+      "cloud": {
+        "owner": "yunrr",
+        "repo": "obsidian-translations",
+        "hash": "5fc2c46d5fc2c46d5fc2c46d5fc2c46d"
+      },
+      "updatedAt": 1785691292078,
+      "createdAt": 1785691292078
+    },
+    "vSP7QYe1ox-HGE0Au1f1CGk5J6D8DpLe": {
+      "id": "vSP7QYe1ox-HGE0Au1f1CGk5J6D8DpLe",
+      "plugin": "table-editor-obsidian",
+      "title": "Advanced Tables",
+      "type": "plugin",
+      "origin": "cloud",
+      "isActive": true,
+      "checksum": "f7f78960b9d520411979f7c882b6e00a8eb8f01d93bb2b002881d6279a0ccd93",
+      "cloud": {
+        "owner": "yunrr",
+        "repo": "obsidian-translations",
+        "hash": "2d77c5d82d77c5d82d77c5d82d77c5d8"
+      },
+      "updatedAt": 1785691292136,
+      "createdAt": 1785691292136
+    },
+    "3_PWeHRlIZnbMg8rJ5pwiINBadqpwU-9": {
+      "id": "3_PWeHRlIZnbMg8rJ5pwiINBadqpwU-9",
+      "plugin": "obsidian-hover-editor",
+      "title": "Hover Editor",
+      "type": "plugin",
+      "origin": "cloud",
+      "isActive": true,
+      "checksum": "760895588b7a3245ef2b756d42ba9abcfbfb26a02b6cac1b241c99a5bb9d77d6",
+      "cloud": {
+        "owner": "yunrr",
+        "repo": "obsidian-translations",
+        "hash": "5de668595de668595de668595de66859"
+      },
+      "updatedAt": 1785691292438,
+      "createdAt": 1785691292438
+    },
+    "gCtbEpEknK3SQyt8CyboVk_1sRBGOVeu": {
+      "id": "gCtbEpEknK3SQyt8CyboVk_1sRBGOVeu",
+      "plugin": "Minimal",
+      "title": "Minimal",
+      "type": "theme",
+      "origin": "cloud",
+      "isActive": true,
+      "checksum": "c31d566e03f27b7c0c75575be4175f1e4c8c99f722cc2de9d08bc327c02c660e",
+      "cloud": {
+        "owner": "yunrr",
+        "repo": "obsidian-translations",
+        "hash": "02ec0b3c02ec0b3c02ec0b3c02ec0b3c"
+      },
+      "updatedAt": 1785691292900,
+      "createdAt": 1785691292900
+    },
+    "q8EbT8xm7j6bVBv_HtTRpnWpWWQ-qoaU": {
+      "id": "q8EbT8xm7j6bVBv_HtTRpnWpWWQ-qoaU",
+      "plugin": "light-mindmap",
+      "title": "Light Mindmap",
+      "type": "plugin",
+      "origin": "local",
+      "isActive": true,
+      "checksum": "a5d3104a3ab3a43e7c469a89834844cbbc138c2425e1c27c9ae69dd945a96a4f",
+      "updatedAt": 1792344409695,
+      "createdAt": 1792344361086
+    }
+  }
+}
