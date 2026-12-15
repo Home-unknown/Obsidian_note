@@ -13,7 +13,7 @@
 这里我们遵循 [MMPose 文档](https://mmpose.readthedocs.io/en/latest/dataset_zoo/2d_body_keypoint.html) 的说明。
 在可视化中，你需要注意：COCO 17 并不是树状结构。
 
-![COCO 17 关键点](assets/COCO-17.png)
+![COCO 17 关键点|400](COCO-17.png)
 
 ```python
 kp_names = [ 'nose', 'left_eye', 'right_eye', 'left_ear', 'right_ear', 'left_shoulder', 'right_shoulder', 'left_elbow', 'right_elbow', 'left_wrist', 'right_wrist', 'left_hip', 'right_hip', 'left_knee', 'right_knee', 'left_ankle', 'right_ankle' ]
@@ -45,7 +45,7 @@ print (bones_idx)
 
 它是一个具有 24 个关节的树状运动学骨架。
 
-![SMPL 关节示意图](assets/SMPL-joints.png)
+![SMPL 关节示意图](SMPL-joints.png)
 
 ```python
 joint_names = [ 'Pelvis', 'L_Hip', 'R_Hip', 'Spine1', 'L_Knee', 'R_Knee', 'Spine2', 'L_Ankle', 'R_Ankle', 'Spine3', 'L_Foot', 'R_Foot', 'Neck', 'L_Collar', 'R_Collar', 'Head', 'L_Shoulder', 'R_Shoulder', 'L_Elbow', 'R_Elbow', 'L_Wrist', 'R_Wrist', 'L_Hand', 'R_Hand' ]

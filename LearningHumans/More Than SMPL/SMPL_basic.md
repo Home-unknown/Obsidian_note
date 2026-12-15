@@ -113,7 +113,7 @@ SMPL 具有 24 个关节的骨架，可以从 SMPL 模型的输出中获取关�
 
 下面展示了 SMPL 模型的关节索引。该图来自 [SMPL-made-simple-FAQs](https://files.is.tue.mpg.de/black/talks/SMPL-made-simple-FAQs.pdf)。
 
-![SMPL 关节示意图](assets/SMPL-joints.png)
+![SMPL 关节示意图](SMPL-joints.png)
 
 下面的代码给出了骨骼（运动学树中的边）。
 

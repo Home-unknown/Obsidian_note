@@ -102,7 +102,7 @@ SKEL 的关节定义如下。
 
 如你所见，与 SMPL 不同，SKEL 并非所有关节都有 3 个自由度。在下图中，每个关节标注为：`<joint_id> <joint_name>(<DoF>)`。
 
-![SKEL 关节示意图](assets/SKEL-joints.png)
+![SKEL 关节示意图](SKEL-joints.png)
 
 下面给出骨骼（运动学树中的边）和关节定义。
 

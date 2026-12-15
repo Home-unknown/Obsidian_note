@@ -1,5 +1,19 @@
 [
   {
+    "id": "1797320890018",
+    "time": 1797320890018,
+    "trigger": "discovery",
+    "summary": {
+      "total": 0,
+      "success": 0,
+      "error": 0,
+      "skipped": 0,
+      "discovered": 0,
+      "upToDate": 0
+    },
+    "details": "[]"
+  },
+  {
     "id": "1797266491290",
     "time": 1797266491290,
     "trigger": "discovery",
@@ -674,20 +688,6 @@
   {
     "id": "1794370139876",
     "time": 1794370139876,
-    "trigger": "discovery",
-    "summary": {
-      "total": 0,
-      "success": 0,
-      "error": 0,
-      "skipped": 0,
-      "discovered": 0,
-      "upToDate": 0
-    },
-    "details": "[]"
-  },
-  {
-    "id": "1794315665172",
-    "time": 1794315665172,
     "trigger": "discovery",
     "summary": {
       "total": 0,
